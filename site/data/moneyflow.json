@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-03",
-  "trade_date": "2026年12月3日",
+  "date": "2026-12-04",
+  "trade_date": "2026年12月4日",
   "inflow_top3": [
     {
-      "name": "计算机",
-      "amount": 29.9
+      "name": "食品饮料",
+      "amount": 22.1
     },
     {
-      "name": "有色金属",
-      "amount": 13.5
+      "name": "家用电器",
+      "amount": 18.1
     },
     {
-      "name": "机械设备",
+      "name": "银行",
       "amount": 12.1
     }
   ],
   "outflow_top3": [
     {
-      "name": "半导体",
-      "amount": -120.5
+      "name": "通信",
+      "amount": -109.4
     },
     {
       "name": "电子元件",
-      "amount": -42.4
+      "amount": -66.3
     },
     {
-      "name": "通信",
-      "amount": -28.3
+      "name": "半导体",
+      "amount": -51.7
     }
   ],
-  "industry_top1": "计算机",
-  "concept_top1": "金属铜"
+  "industry_top1": "食品饮料",
+  "concept_top1": "超级品牌"
 }
