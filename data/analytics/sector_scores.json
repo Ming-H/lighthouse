@@ -1,12 +1,12 @@
 {
-  "date": "20261204",
+  "date": "20261205",
   "scores": [
     {
       "sector": "军工",
-      "score": 79,
-      "week_count": 14,
-      "prev_count": 7,
-      "trend": "+100%",
+      "score": 74,
+      "week_count": 17,
+      "prev_count": 9,
+      "trend": "+89%",
       "policy_level": "中央政治局",
       "intensity_level": "intensive",
       "is_first": false,
@@ -34,6 +34,14 @@
       ],
       "trigger_articles": [
         {
+          "date": "20261205",
+          "title": "[视频]俄称对乌克兰多地发动大规模打击 乌称基辅市遭袭"
+        },
+        {
+          "date": "20261205",
+          "title": "[视频]美媒称美军F-16战机在霍尔木兹海峡附近坠毁 伊朗称美军战机“误击”导致坠毁"
+        },
+        {
           "date": "20261204",
           "title": "[视频]俄称打击乌数据中心等目标 乌称在多方向击退俄军进攻"
         },
@@ -44,14 +52,55 @@
         {
           "date": "20261203",
           "title": "[视频]《二十大以来重要文献选编》中册出版发行"
+        }
+      ]
+    },
+    {
+      "sector": "农业",
+      "score": 64,
+      "week_count": 23,
+      "prev_count": 14,
+      "trend": "+64%",
+      "policy_level": "国务院",
+      "intensity_level": "results",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "600598",
+          "name": "北大荒",
+          "market": "SH"
         },
         {
-          "date": "20261203",
-          "title": "[视频]俄称击落超1600架无人机 乌称德驻乌大使馆遭袭击"
+          "code": "000998",
+          "name": "隆平高科",
+          "market": "SZ"
         },
         {
-          "date": "20261202",
-          "title": "[视频]乌称俄对乌多地实施大规模空袭"
+          "code": "300498",
+          "name": "温氏股份",
+          "market": "SZ"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261205",
+          "title": "[视频]夯实粮食丰产基础 高标准农田加紧建设"
+        },
+        {
+          "date": "20261205",
+          "title": "[视频]国际联播快讯"
+        },
+        {
+          "date": "20261204",
+          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化"
+        },
+        {
+          "date": "20261204",
+          "title": "[视频]纪念杨汝岱同志诞辰100周年座谈会在京举行 王沪宁出席"
+        },
+        {
+          "date": "20261204",
+          "title": "[视频]【文化中国行】至味是中餐"
         }
       ]
     },
@@ -59,8 +108,8 @@
       "sector": "机器人",
       "score": 63,
       "week_count": 5,
-      "prev_count": 8,
-      "trend": "+-38%",
+      "prev_count": 6,
+      "trend": "+-17%",
       "policy_level": "国务院",
       "intensity_level": "intensive",
       "is_first": false,
@@ -112,9 +161,9 @@
     {
       "sector": "消费",
       "score": 63,
-      "week_count": 11,
+      "week_count": 8,
       "prev_count": 13,
-      "trend": "+-15%",
+      "trend": "+-38%",
       "policy_level": "国务院",
       "intensity_level": "intensive",
       "is_first": false,
@@ -159,56 +208,43 @@
       ]
     },
     {
-      "sector": "AI人工智能",
-      "score": 63,
-      "week_count": 17,
-      "prev_count": 19,
-      "trend": "+-11%",
-      "policy_level": "国务院",
+      "sector": "新能源汽车",
+      "score": 61,
+      "week_count": 5,
+      "prev_count": 3,
+      "trend": "+67%",
+      "policy_level": "",
       "intensity_level": "intensive",
       "is_first": false,
       "stocks": [
         {
-          "code": "002230",
-          "name": "科大讯飞",
+          "code": "300750",
+          "name": "宁德时代",
           "market": "SZ"
         },
         {
-          "code": "688787",
-          "name": "海天瑞声",
-          "market": "SH"
-        },
-        {
-          "code": "300454",
-          "name": "深信服",
+          "code": "002594",
+          "name": "比亚迪",
           "market": "SZ"
         },
         {
-          "code": "688041",
-          "name": "海光信息",
+          "code": "688561",
+          "name": "奇安信",
           "market": "SH"
         }
       ],
       "trigger_articles": [
         {
           "date": "20261204",
-          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化"
-        },
-        {
-          "date": "20261204",
-          "title": "[视频]前10个月我国服务贸易保持较快增长"
-        },
-        {
-          "date": "20261204",
-          "title": "[视频]国内联播快讯"
+          "title": "[视频]【赓续长征精神 奋进复兴征程】陕西：深耕红色沃土 走好新的长征路"
         },
         {
           "date": "20261203",
           "title": "[视频]【勇毅前行开新局——2026年中国经济回望】加快建设先进制造业集群 拓展中国制造新优势"
         },
         {
-          "date": "20261203",
-          "title": "[视频]我国机械工业持续向新向优 量质齐升"
+          "date": "20261129",
+          "title": "[视频]我国新能源装备循环利用体系加快成型"
         }
       ]
     },
@@ -251,43 +287,48 @@
       ]
     },
     {
-      "sector": "农业",
+      "sector": "AI人工智能",
       "score": 59,
-      "week_count": 19,
-      "prev_count": 14,
-      "trend": "+36%",
+      "week_count": 17,
+      "prev_count": 17,
+      "trend": "+0%",
       "policy_level": "国务院",
       "intensity_level": "results",
       "is_first": false,
       "stocks": [
         {
-          "code": "600598",
-          "name": "北大荒",
+          "code": "002230",
+          "name": "科大讯飞",
+          "market": "SZ"
+        },
+        {
+          "code": "688787",
+          "name": "海天瑞声",
           "market": "SH"
         },
         {
-          "code": "000998",
-          "name": "隆平高科",
+          "code": "300454",
+          "name": "深信服",
           "market": "SZ"
         },
         {
-          "code": "300498",
-          "name": "温氏股份",
-          "market": "SZ"
+          "code": "688041",
+          "name": "海光信息",
+          "market": "SH"
         }
       ],
       "trigger_articles": [
+        {
+          "date": "20261205",
+          "title": "[视频]国内联播快讯"
+        },
         {
           "date": "20261204",
           "title": "[视频]【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化"
         },
         {
           "date": "20261204",
-          "title": "[视频]纪念杨汝岱同志诞辰100周年座谈会在京举行 王沪宁出席"
-        },
-        {
-          "date": "20261204",
-          "title": "[视频]【文化中国行】至味是中餐"
+          "title": "[视频]前10个月我国服务贸易保持较快增长"
         },
         {
           "date": "20261204",
@@ -295,107 +336,17 @@
         },
         {
           "date": "20261203",
-          "title": "[视频]国务院新闻办举行“新征程上的奋斗者”中外记者见面会"
-        }
-      ]
-    },
-    {
-      "sector": "石油能源",
-      "score": 56,
-      "week_count": 7,
-      "prev_count": 7,
-      "trend": "+0%",
-      "policy_level": "",
-      "intensity_level": "intensive",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "601857",
-          "name": "中国石油",
-          "market": "SH"
-        },
-        {
-          "code": "600028",
-          "name": "中国石化",
-          "market": "SH"
-        },
-        {
-          "code": "600938",
-          "name": "中国海油",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261204",
-          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化"
-        },
-        {
-          "date": "20261204",
-          "title": "[视频]国际联播快讯"
-        },
-        {
-          "date": "20261130",
-          "title": "[视频]国际联播快讯"
-        },
-        {
-          "date": "20261128",
-          "title": "[视频]伊朗称夺回被美军劫持的油轮 美军否认"
-        },
-        {
-          "date": "20261128",
-          "title": "[视频]国际联播快讯"
-        }
-      ]
-    },
-    {
-      "sector": "新能源汽车",
-      "score": 56,
-      "week_count": 5,
-      "prev_count": 4,
-      "trend": "+25%",
-      "policy_level": "",
-      "intensity_level": "intensive",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "300750",
-          "name": "宁德时代",
-          "market": "SZ"
-        },
-        {
-          "code": "002594",
-          "name": "比亚迪",
-          "market": "SZ"
-        },
-        {
-          "code": "688561",
-          "name": "奇安信",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261204",
-          "title": "[视频]【赓续长征精神 奋进复兴征程】陕西：深耕红色沃土 走好新的长征路"
-        },
-        {
-          "date": "20261203",
           "title": "[视频]【勇毅前行开新局——2026年中国经济回望】加快建设先进制造业集群 拓展中国制造新优势"
-        },
-        {
-          "date": "20261129",
-          "title": "[视频]我国新能源装备循环利用体系加快成型"
         }
       ]
     },
     {
       "sector": "银行金融",
-      "score": 55,
+      "score": 58,
       "week_count": 4,
-      "prev_count": 6,
-      "trend": "+-33%",
-      "policy_level": "央行",
+      "prev_count": 7,
+      "trend": "+-43%",
+      "policy_level": "国务院",
       "intensity_level": "intensive",
       "is_first": false,
       "stocks": [
@@ -417,6 +368,10 @@
       ],
       "trigger_articles": [
         {
+          "date": "20261205",
+          "title": "[视频]国际联播快讯"
+        },
+        {
           "date": "20261203",
           "title": "[视频]中老铁路开通五年 “黄金大通道”效应持续显现"
         },
@@ -427,64 +382,16 @@
         {
           "date": "20261202",
           "title": "[视频]李强分别会见世界银行、国际货币基金组织、世界贸易组织负责人"
-        },
-        {
-          "date": "20261128",
-          "title": "[视频]国内联播快讯"
-        }
-      ]
-    },
-    {
-      "sector": "外贸",
-      "score": 54,
-      "week_count": 15,
-      "prev_count": 29,
-      "trend": "+-48%",
-      "policy_level": "国务院",
-      "intensity_level": "results",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "601872",
-          "name": "招商港口",
-          "market": "SH"
-        },
-        {
-          "code": "600018",
-          "name": "上港集团",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261204",
-          "title": "[视频]前10个月我国服务贸易保持较快增长"
-        },
-        {
-          "date": "20261203",
-          "title": "[视频]我国机械工业持续向新向优 量质齐升"
-        },
-        {
-          "date": "20261203",
-          "title": "[视频]中老铁路开通五年 “黄金大通道”效应持续显现"
-        },
-        {
-          "date": "20261203",
-          "title": "[视频]国内联播快讯"
-        },
-        {
-          "date": "20261202",
-          "title": "[视频]李强分别会见世界银行、国际货币基金组织、世界贸易组织负责人"
         }
       ]
     },
     {
       "sector": "基建投资",
-      "score": 51,
+      "score": 55,
       "week_count": 18,
-      "prev_count": 21,
-      "trend": "+-14%",
-      "policy_level": "央行",
+      "prev_count": 26,
+      "trend": "+-31%",
+      "policy_level": "中央政治局",
       "intensity_level": "results",
       "is_first": false,
       "stocks": [
@@ -511,111 +418,109 @@
       ],
       "trigger_articles": [
         {
-          "date": "20261204",
-          "title": "[视频]降雪天气影响北方多地"
+          "date": "20261205",
+          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】全国统一大市场建设向纵深推进"
         },
         {
-          "date": "20261204",
-          "title": "[视频]国内联播快讯"
+          "date": "20261205",
+          "title": "[视频]丁薛祥出席2026年郑州—卢森堡“空中丝绸之路”国际合作论坛并会见与会外国领导人"
         },
         {
-          "date": "20261204",
-          "title": "[视频]俄称打击乌数据中心等目标 乌称在多方向击退俄军进攻"
+          "date": "20261205",
+          "title": "[视频]各地开展志愿服务活动 弘扬志愿精神"
         },
         {
-          "date": "20261203",
-          "title": "[视频]王沪宁陪同朝鲜劳动党总书记、国务委员长金正恩访问天津"
+          "date": "20261205",
+          "title": "[视频]国务院安委会对福建宁德福鼎段吉坑隧道车辆着火事故查处挂牌督办"
         },
         {
-          "date": "20261203",
-          "title": "[视频]中老铁路开通五年 “黄金大通道”效应持续显现"
+          "date": "20261205",
+          "title": "[视频]俄称对乌克兰多地发动大规模打击 乌称基辅市遭袭"
         }
       ]
     },
     {
-      "sector": "新能源",
+      "sector": "外贸",
+      "score": 54,
+      "week_count": 18,
+      "prev_count": 29,
+      "trend": "+-38%",
+      "policy_level": "国务院",
+      "intensity_level": "results",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "601872",
+          "name": "招商港口",
+          "market": "SH"
+        },
+        {
+          "code": "600018",
+          "name": "上港集团",
+          "market": "SH"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261205",
+          "title": "[视频]丁薛祥出席2026年郑州—卢森堡“空中丝绸之路”国际合作论坛并会见与会外国领导人"
+        },
+        {
+          "date": "20261205",
+          "title": "[视频]各地开展志愿服务活动 弘扬志愿精神"
+        },
+        {
+          "date": "20261205",
+          "title": "[视频]国内联播快讯"
+        },
+        {
+          "date": "20261204",
+          "title": "[视频]前10个月我国服务贸易保持较快增长"
+        },
+        {
+          "date": "20261203",
+          "title": "[视频]我国机械工业持续向新向优 量质齐升"
+        }
+      ]
+    },
+    {
+      "sector": "石油能源",
       "score": 51,
-      "week_count": 7,
-      "prev_count": 16,
-      "trend": "+-56%",
+      "week_count": 5,
+      "prev_count": 10,
+      "trend": "+-50%",
       "policy_level": "",
       "intensity_level": "intensive",
       "is_first": false,
       "stocks": [
         {
-          "code": "601012",
-          "name": "隆基绿能",
+          "code": "601857",
+          "name": "中国石油",
           "market": "SH"
         },
         {
-          "code": "300274",
-          "name": "阳光电源",
-          "market": "SZ"
-        },
-        {
-          "code": "600905",
-          "name": "三峡能源",
+          "code": "600028",
+          "name": "中国石化",
           "market": "SH"
         },
         {
-          "code": "002459",
-          "name": "晶澳科技",
-          "market": "SZ"
+          "code": "600938",
+          "name": "中国海油",
+          "market": "SH"
         }
       ],
       "trigger_articles": [
+        {
+          "date": "20261205",
+          "title": "[视频]美媒称美军F-16战机在霍尔木兹海峡附近坠毁 伊朗称美军战机“误击”导致坠毁"
+        },
         {
           "date": "20261204",
-          "title": "[视频]【赓续长征精神 奋进复兴征程】陕西：深耕红色沃土 走好新的长征路"
+          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化"
         },
         {
-          "date": "20261203",
-          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】加快建设先进制造业集群 拓展中国制造新优势"
-        },
-        {
-          "date": "20261202",
+          "date": "20261204",
           "title": "[视频]国际联播快讯"
-        },
-        {
-          "date": "20261129",
-          "title": "[视频]我国新能源装备循环利用体系加快成型"
-        },
-        {
-          "date": "20261129",
-          "title": "[视频]国内联播快讯"
-        }
-      ]
-    },
-    {
-      "sector": "医药",
-      "score": 41,
-      "week_count": 3,
-      "prev_count": 12,
-      "trend": "+-75%",
-      "policy_level": "",
-      "intensity_level": "intensive",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "600276",
-          "name": "恒瑞医药",
-          "market": "SH"
-        },
-        {
-          "code": "000538",
-          "name": "云南白药",
-          "market": "SZ"
-        },
-        {
-          "code": "300760",
-          "name": "迈瑞医疗",
-          "market": "SZ"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261203",
-          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】加快建设先进制造业集群 拓展中国制造新优势"
         },
         {
           "date": "20261130",
@@ -624,48 +529,11 @@
       ]
     },
     {
-      "sector": "房地产",
-      "score": 40,
-      "week_count": 2,
-      "prev_count": 4,
-      "trend": "+-50%",
-      "policy_level": "国家发改委",
-      "intensity_level": "advancing",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "001979",
-          "name": "招商蛇口",
-          "market": "SZ"
-        },
-        {
-          "code": "600048",
-          "name": "保利发展",
-          "market": "SH"
-        },
-        {
-          "code": "000002",
-          "name": "万科A",
-          "market": "SZ"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261204",
-          "title": "[视频]国内联播快讯"
-        },
-        {
-          "date": "20261129",
-          "title": "[视频]【学习贯彻五中全会精神在基层】辽宁本溪：让路灯亮到百姓的心坎上 新疆乌鲁木齐：回应群众关切 办好民生实事"
-        }
-      ]
-    },
-    {
       "sector": "工程机械",
-      "score": 36,
-      "week_count": 2,
+      "score": 51,
+      "week_count": 4,
       "prev_count": 4,
-      "trend": "+-50%",
+      "trend": "+0%",
       "policy_level": "",
       "intensity_level": "intensive",
       "is_first": false,
@@ -693,6 +561,10 @@
       ],
       "trigger_articles": [
         {
+          "date": "20261205",
+          "title": "[视频]夯实粮食丰产基础 高标准农田加紧建设"
+        },
+        {
           "date": "20261203",
           "title": "[视频]【勇毅前行开新局——2026年中国经济回望】加快建设先进制造业集群 拓展中国制造新优势"
         },
@@ -703,11 +575,151 @@
       ]
     },
     {
+      "sector": "医药",
+      "score": 51,
+      "week_count": 5,
+      "prev_count": 9,
+      "trend": "+-44%",
+      "policy_level": "",
+      "intensity_level": "intensive",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "600276",
+          "name": "恒瑞医药",
+          "market": "SH"
+        },
+        {
+          "code": "000538",
+          "name": "云南白药",
+          "market": "SZ"
+        },
+        {
+          "code": "300760",
+          "name": "迈瑞医疗",
+          "market": "SZ"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261205",
+          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】全国统一大市场建设向纵深推进"
+        },
+        {
+          "date": "20261205",
+          "title": "[视频]【学习贯彻五中全会精神在基层】江西南昌：把民生实事办到群众心坎上 内蒙古包头：把服务新就业群体的工作做细做实"
+        },
+        {
+          "date": "20261203",
+          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】加快建设先进制造业集群 拓展中国制造新优势"
+        },
+        {
+          "date": "20261130",
+          "title": "[视频]国际联播快讯"
+        }
+      ]
+    },
+    {
+      "sector": "新能源",
+      "score": 51,
+      "week_count": 8,
+      "prev_count": 14,
+      "trend": "+-43%",
+      "policy_level": "",
+      "intensity_level": "intensive",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "601012",
+          "name": "隆基绿能",
+          "market": "SH"
+        },
+        {
+          "code": "300274",
+          "name": "阳光电源",
+          "market": "SZ"
+        },
+        {
+          "code": "600905",
+          "name": "三峡能源",
+          "market": "SH"
+        },
+        {
+          "code": "002459",
+          "name": "晶澳科技",
+          "market": "SZ"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261205",
+          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】全国统一大市场建设向纵深推进"
+        },
+        {
+          "date": "20261204",
+          "title": "[视频]【赓续长征精神 奋进复兴征程】陕西：深耕红色沃土 走好新的长征路"
+        },
+        {
+          "date": "20261203",
+          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】加快建设先进制造业集群 拓展中国制造新优势"
+        },
+        {
+          "date": "20261202",
+          "title": "[视频]国际联播快讯"
+        },
+        {
+          "date": "20261129",
+          "title": "[视频]我国新能源装备循环利用体系加快成型"
+        }
+      ]
+    },
+    {
+      "sector": "房地产",
+      "score": 51,
+      "week_count": 3,
+      "prev_count": 4,
+      "trend": "+-25%",
+      "policy_level": "国家发改委",
+      "intensity_level": "intensive",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "001979",
+          "name": "招商蛇口",
+          "market": "SZ"
+        },
+        {
+          "code": "600048",
+          "name": "保利发展",
+          "market": "SH"
+        },
+        {
+          "code": "000002",
+          "name": "万科A",
+          "market": "SZ"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261205",
+          "title": "[视频]【学习贯彻五中全会精神在基层】江西南昌：把民生实事办到群众心坎上 内蒙古包头：把服务新就业群体的工作做细做实"
+        },
+        {
+          "date": "20261204",
+          "title": "[视频]国内联播快讯"
+        },
+        {
+          "date": "20261129",
+          "title": "[视频]【学习贯彻五中全会精神在基层】辽宁本溪：让路灯亮到百姓的心坎上 新疆乌鲁木齐：回应群众关切 办好民生实事"
+        }
+      ]
+    },
+    {
       "sector": "黄金",
-      "score": 25,
-      "week_count": 1,
+      "score": 35,
+      "week_count": 2,
       "prev_count": 2,
-      "trend": "+-50%",
+      "trend": "+0%",
       "policy_level": "",
       "intensity_level": "advancing",
       "is_first": false,
@@ -730,8 +742,45 @@
       ],
       "trigger_articles": [
         {
+          "date": "20261205",
+          "title": "[视频]夯实粮食丰产基础 高标准农田加紧建设"
+        },
+        {
           "date": "20261203",
           "title": "[视频]中老铁路开通五年 “黄金大通道”效应持续显现"
+        }
+      ]
+    },
+    {
+      "sector": "数据要素",
+      "score": 31,
+      "week_count": 1,
+      "prev_count": 5,
+      "trend": "+-80%",
+      "policy_level": "",
+      "intensity_level": "intensive",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "603138",
+          "name": "海量数据",
+          "market": "SH"
+        },
+        {
+          "code": "300188",
+          "name": "美亚柏科",
+          "market": "SZ"
+        },
+        {
+          "code": "300451",
+          "name": "创业慧康",
+          "market": "SZ"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261205",
+          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】全国统一大市场建设向纵深推进"
         }
       ]
     },
@@ -739,8 +788,8 @@
       "sector": "钢铁",
       "score": 25,
       "week_count": 1,
-      "prev_count": 3,
-      "trend": "+-67%",
+      "prev_count": 2,
+      "trend": "+-50%",
       "policy_level": "",
       "intensity_level": "advancing",
       "is_first": false,
@@ -767,8 +816,8 @@
       "sector": "半导体",
       "score": 25,
       "week_count": 1,
-      "prev_count": 4,
-      "trend": "+-75%",
+      "prev_count": 3,
+      "trend": "+-67%",
       "policy_level": "",
       "intensity_level": "advancing",
       "is_first": false,
