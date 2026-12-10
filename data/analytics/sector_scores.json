@@ -1,14 +1,46 @@
 {
-  "date": "20261208",
+  "date": "20261209",
   "scores": [
     {
+      "sector": "煤炭",
+      "score": 75,
+      "week_count": 2,
+      "prev_count": 0,
+      "trend": "NEW",
+      "policy_level": "中央政治局",
+      "intensity_level": "results",
+      "is_first": true,
+      "stocks": [
+        {
+          "code": "601088",
+          "name": "中国神华",
+          "market": "SH"
+        },
+        {
+          "code": "601898",
+          "name": "中煤能源",
+          "market": "SH"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261209",
+          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】关山万重 一路向前"
+        },
+        {
+          "date": "20261207",
+          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】特色筑根基 新质育未来"
+        }
+      ]
+    },
+    {
       "sector": "机器人",
-      "score": 83,
+      "score": 74,
       "week_count": 10,
-      "prev_count": 2,
-      "trend": "+400%",
+      "prev_count": 1,
+      "trend": "+900%",
       "policy_level": "国务院",
-      "intensity_level": "intensive",
+      "intensity_level": "results",
       "is_first": false,
       "stocks": [
         {
@@ -34,6 +66,10 @@
       ],
       "trigger_articles": [
         {
+          "date": "20261209",
+          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】关山万重 一路向前"
+        },
+        {
           "date": "20261208",
           "title": "[视频]今年前11个月我国货物贸易进出口49.8万亿元"
         },
@@ -48,10 +84,6 @@
         {
           "date": "20261204",
           "title": "[视频]【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化"
-        },
-        {
-          "date": "20261204",
-          "title": "[视频]织密全域物流网 让生活更便捷"
         }
       ]
     },
@@ -59,8 +91,8 @@
       "sector": "军工",
       "score": 73,
       "week_count": 17,
-      "prev_count": 9,
-      "trend": "+89%",
+      "prev_count": 10,
+      "trend": "+70%",
       "policy_level": "国务院",
       "intensity_level": "intensive",
       "is_first": false,
@@ -88,6 +120,14 @@
       ],
       "trigger_articles": [
         {
+          "date": "20261209",
+          "title": "[视频]中央军委主席习近平签署命令 发布《军队战略规划工作条例》"
+        },
+        {
+          "date": "20261209",
+          "title": "[视频]联播快讯"
+        },
+        {
           "date": "20261207",
           "title": "[视频]第十六届中国航展今天开幕 参展阵容焕新升级"
         },
@@ -98,59 +138,6 @@
         {
           "date": "20261206",
           "title": "[视频]国际联播快讯"
-        },
-        {
-          "date": "20261205",
-          "title": "[视频]俄称对乌克兰多地发动大规模打击 乌称基辅市遭袭"
-        },
-        {
-          "date": "20261205",
-          "title": "[视频]美媒称美军F-16战机在霍尔木兹海峡附近坠毁 伊朗称美军战机“误击”导致坠毁"
-        }
-      ]
-    },
-    {
-      "sector": "新能源汽车",
-      "score": 71,
-      "week_count": 6,
-      "prev_count": 2,
-      "trend": "+200%",
-      "policy_level": "",
-      "intensity_level": "intensive",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "300750",
-          "name": "宁德时代",
-          "market": "SZ"
-        },
-        {
-          "code": "002594",
-          "name": "比亚迪",
-          "market": "SZ"
-        },
-        {
-          "code": "688561",
-          "name": "奇安信",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261208",
-          "title": "[视频]今年前11个月我国货物贸易进出口49.8万亿元"
-        },
-        {
-          "date": "20261207",
-          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】特色筑根基 新质育未来"
-        },
-        {
-          "date": "20261204",
-          "title": "[视频]【赓续长征精神 奋进复兴征程】陕西：深耕红色沃土 走好新的长征路"
-        },
-        {
-          "date": "20261203",
-          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】加快建设先进制造业集群 拓展中国制造新优势"
         }
       ]
     },
@@ -192,84 +179,235 @@
       ]
     },
     {
-      "sector": "基建投资",
-      "score": 69,
-      "week_count": 22,
-      "prev_count": 21,
-      "trend": "+5%",
-      "policy_level": "中央政治局",
+      "sector": "新能源汽车",
+      "score": 71,
+      "week_count": 6,
+      "prev_count": 1,
+      "trend": "+500%",
+      "policy_level": "",
       "intensity_level": "intensive",
       "is_first": false,
       "stocks": [
         {
-          "code": "601186",
-          "name": "中国铁建",
-          "market": "SH"
+          "code": "300750",
+          "name": "宁德时代",
+          "market": "SZ"
         },
         {
-          "code": "601800",
-          "name": "中国交建",
-          "market": "SH"
+          "code": "002594",
+          "name": "比亚迪",
+          "market": "SZ"
         },
         {
-          "code": "601669",
-          "name": "中国电建",
-          "market": "SH"
-        },
-        {
-          "code": "601390",
-          "name": "中国中铁",
+          "code": "688561",
+          "name": "奇安信",
           "market": "SH"
         }
       ],
       "trigger_articles": [
         {
           "date": "20261208",
-          "title": "[视频]习近平在中国文联第十二次全国代表大会 中国作协第十一次全国代表大会开幕式上强调 坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面"
+          "title": "[视频]今年前11个月我国货物贸易进出口49.8万亿元"
         },
         {
-          "date": "20261208",
-          "title": "[视频]赵乐际同智利参议长会谈"
+          "date": "20261207",
+          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】特色筑根基 新质育未来"
         },
         {
-          "date": "20261206",
-          "title": "[视频]【铸牢共同体 中华一家亲】云南：心手相牵绘就幸福新画卷"
+          "date": "20261204",
+          "title": "[视频]【赓续长征精神 奋进复兴征程】陕西：深耕红色沃土 走好新的长征路"
         },
         {
-          "date": "20261206",
-          "title": "[视频]大范围雨雪天气来袭 各地多举措防范"
-        },
-        {
-          "date": "20261205",
-          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】全国统一大市场建设向纵深推进"
+          "date": "20261203",
+          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】加快建设先进制造业集群 拓展中国制造新优势"
         }
       ]
     },
     {
-      "sector": "煤炭",
-      "score": 66,
-      "week_count": 1,
-      "prev_count": 0,
-      "trend": "NEW",
-      "policy_level": "",
-      "intensity_level": "intensive",
-      "is_first": true,
+      "sector": "新能源",
+      "score": 70,
+      "week_count": 13,
+      "prev_count": 6,
+      "trend": "+117%",
+      "policy_level": "中央政治局",
+      "intensity_level": "results",
+      "is_first": false,
       "stocks": [
         {
-          "code": "601088",
-          "name": "中国神华",
+          "code": "601012",
+          "name": "隆基绿能",
           "market": "SH"
         },
         {
-          "code": "601898",
-          "name": "中煤能源",
+          "code": "300274",
+          "name": "阳光电源",
+          "market": "SZ"
+        },
+        {
+          "code": "600905",
+          "name": "三峡能源",
           "market": "SH"
+        },
+        {
+          "code": "002459",
+          "name": "晶澳科技",
+          "market": "SZ"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261209",
+          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】关山万重 一路向前"
+        },
+        {
+          "date": "20261209",
+          "title": "[视频]李强同波兰总理会谈"
+        },
+        {
+          "date": "20261209",
+          "title": "[视频]联播快讯"
+        },
+        {
+          "date": "20261208",
+          "title": "[视频]习近平同冰岛总统就中冰建交55周年互致贺电"
+        },
+        {
+          "date": "20261208",
+          "title": "[视频]赵乐际同智利参议长会谈"
+        }
+      ]
+    },
+    {
+      "sector": "石油能源",
+      "score": 70,
+      "week_count": 10,
+      "prev_count": 5,
+      "trend": "+100%",
+      "policy_level": "中央政治局",
+      "intensity_level": "results",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "601857",
+          "name": "中国石油",
+          "market": "SH"
+        },
+        {
+          "code": "600028",
+          "name": "中国石化",
+          "market": "SH"
+        },
+        {
+          "code": "600938",
+          "name": "中国海油",
+          "market": "SH"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261209",
+          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】关山万重 一路向前"
+        },
+        {
+          "date": "20261207",
+          "title": "[视频]国际联播快讯"
+        },
+        {
+          "date": "20261206",
+          "title": "[视频]伊朗外长：“非战非和”的局面是不可接受的"
+        },
+        {
+          "date": "20261206",
+          "title": "[视频]国际联播快讯"
+        },
+        {
+          "date": "20261205",
+          "title": "[视频]美媒称美军F-16战机在霍尔木兹海峡附近坠毁 伊朗称美军战机“误击”导致坠毁"
+        }
+      ]
+    },
+    {
+      "sector": "外贸",
+      "score": 69,
+      "week_count": 38,
+      "prev_count": 19,
+      "trend": "+100%",
+      "policy_level": "国务院",
+      "intensity_level": "results",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "601872",
+          "name": "招商港口",
+          "market": "SH"
+        },
+        {
+          "code": "600018",
+          "name": "上港集团",
+          "market": "SH"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261209",
+          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】关山万重 一路向前"
+        },
+        {
+          "date": "20261209",
+          "title": "[视频]李强同波兰总理会谈"
+        },
+        {
+          "date": "20261209",
+          "title": "[视频]韩正会见英国伦敦金融城市长"
+        },
+        {
+          "date": "20261208",
+          "title": "[视频]习近平会见波兰总理"
+        },
+        {
+          "date": "20261208",
+          "title": "[视频]赵乐际同智利参议长会谈"
+        }
+      ]
+    },
+    {
+      "sector": "房地产",
+      "score": 67,
+      "week_count": 4,
+      "prev_count": 1,
+      "trend": "+300%",
+      "policy_level": "国家发改委",
+      "intensity_level": "results",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "001979",
+          "name": "招商蛇口",
+          "market": "SZ"
+        },
+        {
+          "code": "600048",
+          "name": "保利发展",
+          "market": "SH"
+        },
+        {
+          "code": "000002",
+          "name": "万科A",
+          "market": "SZ"
         }
       ],
       "trigger_articles": [
         {
           "date": "20261207",
-          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】特色筑根基 新质育未来"
+          "title": "[视频]中共中央政治局召开会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作 中共中央总书记习近平主持会议"
+        },
+        {
+          "date": "20261205",
+          "title": "[视频]【学习贯彻五中全会精神在基层】江西南昌：把民生实事办到群众心坎上 内蒙古包头：把服务新就业群体的工作做细做实"
+        },
+        {
+          "date": "20261204",
+          "title": "[视频]国内联播快讯"
         }
       ]
     },
@@ -311,60 +449,11 @@
       ]
     },
     {
-      "sector": "消费",
-      "score": 64,
-      "week_count": 13,
-      "prev_count": 8,
-      "trend": "+62%",
-      "policy_level": "国务院",
-      "intensity_level": "results",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "600519",
-          "name": "贵州茅台",
-          "market": "SH"
-        },
-        {
-          "code": "000858",
-          "name": "五粮液",
-          "market": "SZ"
-        },
-        {
-          "code": "601888",
-          "name": "中国中免",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261207",
-          "title": "[视频]中共中央政治局召开会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作 中共中央总书记习近平主持会议"
-        },
-        {
-          "date": "20261207",
-          "title": "[视频]征求对经济工作的意见和建议 中共中央召开党外人士座谈会 习近平主持并发表重要讲话"
-        },
-        {
-          "date": "20261206",
-          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】服务业扩能提质 拓展经济增长新空间"
-        },
-        {
-          "date": "20261206",
-          "title": "[视频]【一线调研】一场航展如何带动一条产业链"
-        },
-        {
-          "date": "20261206",
-          "title": "[视频]国内联播快讯"
-        }
-      ]
-    },
-    {
       "sector": "AI人工智能",
       "score": 64,
-      "week_count": 28,
-      "prev_count": 15,
-      "trend": "+87%",
+      "week_count": 29,
+      "prev_count": 17,
+      "trend": "+71%",
       "policy_level": "国务院",
       "intensity_level": "results",
       "is_first": false,
@@ -392,216 +481,33 @@
       ],
       "trigger_articles": [
         {
+          "date": "20261209",
+          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】关山万重 一路向前"
+        },
+        {
+          "date": "20261209",
+          "title": "[视频]李强同波兰总理会谈"
+        },
+        {
+          "date": "20261209",
+          "title": "[视频]11月份全国居民消费价格指数温和上涨"
+        },
+        {
           "date": "20261208",
           "title": "[视频]习近平在中国文联第十二次全国代表大会 中国作协第十一次全国代表大会开幕式上强调 坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面"
         },
         {
           "date": "20261208",
           "title": "[视频]习近平会见波兰总理"
-        },
-        {
-          "date": "20261208",
-          "title": "[视频]习近平同冰岛总统就中冰建交55周年互致贺电"
-        },
-        {
-          "date": "20261208",
-          "title": "[视频]赵乐际同智利参议长会谈"
-        },
-        {
-          "date": "20261208",
-          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】我国持续推进高水平对外开放"
-        }
-      ]
-    },
-    {
-      "sector": "银行金融",
-      "score": 64,
-      "week_count": 6,
-      "prev_count": 4,
-      "trend": "+50%",
-      "policy_level": "国务院",
-      "intensity_level": "results",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "601398",
-          "name": "工商银行",
-          "market": "SH"
-        },
-        {
-          "code": "600036",
-          "name": "招商银行",
-          "market": "SH"
-        },
-        {
-          "code": "601166",
-          "name": "兴业银行",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261207",
-          "title": "[视频]中共中央政治局召开会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作 中共中央总书记习近平主持会议"
-        },
-        {
-          "date": "20261206",
-          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】服务业扩能提质 拓展经济增长新空间"
-        },
-        {
-          "date": "20261205",
-          "title": "[视频]国际联播快讯"
-        },
-        {
-          "date": "20261203",
-          "title": "[视频]中老铁路开通五年 “黄金大通道”效应持续显现"
-        },
-        {
-          "date": "20261202",
-          "title": "[视频]李强同主要国际经济组织负责人举行“1+10”对话会"
-        }
-      ]
-    },
-    {
-      "sector": "外贸",
-      "score": 64,
-      "week_count": 31,
-      "prev_count": 19,
-      "trend": "+63%",
-      "policy_level": "国务院",
-      "intensity_level": "results",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "601872",
-          "name": "招商港口",
-          "market": "SH"
-        },
-        {
-          "code": "600018",
-          "name": "上港集团",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261208",
-          "title": "[视频]习近平会见波兰总理"
-        },
-        {
-          "date": "20261208",
-          "title": "[视频]赵乐际同智利参议长会谈"
-        },
-        {
-          "date": "20261208",
-          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】我国持续推进高水平对外开放"
-        },
-        {
-          "date": "20261208",
-          "title": "[视频]今年前11个月我国货物贸易进出口49.8万亿元"
-        },
-        {
-          "date": "20261208",
-          "title": "[视频]联播快讯"
-        }
-      ]
-    },
-    {
-      "sector": "房地产",
-      "score": 62,
-      "week_count": 4,
-      "prev_count": 2,
-      "trend": "+100%",
-      "policy_level": "国家发改委",
-      "intensity_level": "results",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "001979",
-          "name": "招商蛇口",
-          "market": "SZ"
-        },
-        {
-          "code": "600048",
-          "name": "保利发展",
-          "market": "SH"
-        },
-        {
-          "code": "000002",
-          "name": "万科A",
-          "market": "SZ"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261207",
-          "title": "[视频]中共中央政治局召开会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作 中共中央总书记习近平主持会议"
-        },
-        {
-          "date": "20261205",
-          "title": "[视频]【学习贯彻五中全会精神在基层】江西南昌：把民生实事办到群众心坎上 内蒙古包头：把服务新就业群体的工作做细做实"
-        },
-        {
-          "date": "20261204",
-          "title": "[视频]国内联播快讯"
-        }
-      ]
-    },
-    {
-      "sector": "农业",
-      "score": 59,
-      "week_count": 19,
-      "prev_count": 13,
-      "trend": "+46%",
-      "policy_level": "国务院",
-      "intensity_level": "results",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "600598",
-          "name": "北大荒",
-          "market": "SH"
-        },
-        {
-          "code": "000998",
-          "name": "隆平高科",
-          "market": "SZ"
-        },
-        {
-          "code": "300498",
-          "name": "温氏股份",
-          "market": "SZ"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261207",
-          "title": "[视频]中共中央政治局召开会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作 中共中央总书记习近平主持会议"
-        },
-        {
-          "date": "20261206",
-          "title": "[视频]【新思想引领新征程】担负起新的文化使命 谱写文艺事业繁荣发展新篇章"
-        },
-        {
-          "date": "20261205",
-          "title": "[视频]夯实粮食丰产基础 高标准农田加紧建设"
-        },
-        {
-          "date": "20261205",
-          "title": "[视频]国际联播快讯"
-        },
-        {
-          "date": "20261204",
-          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化"
         }
       ]
     },
     {
       "sector": "半导体",
-      "score": 59,
+      "score": 64,
       "week_count": 3,
-      "prev_count": 3,
-      "trend": "+0%",
+      "prev_count": 2,
+      "trend": "+50%",
       "policy_level": "中央政治局",
       "intensity_level": "intensive",
       "is_first": false,
@@ -639,6 +545,207 @@
         {
           "date": "20261203",
           "title": "[视频]【勇毅前行开新局——2026年中国经济回望】加快建设先进制造业集群 拓展中国制造新优势"
+        }
+      ]
+    },
+    {
+      "sector": "农业",
+      "score": 64,
+      "week_count": 19,
+      "prev_count": 11,
+      "trend": "+73%",
+      "policy_level": "国务院",
+      "intensity_level": "results",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "600598",
+          "name": "北大荒",
+          "market": "SH"
+        },
+        {
+          "code": "000998",
+          "name": "隆平高科",
+          "market": "SZ"
+        },
+        {
+          "code": "300498",
+          "name": "温氏股份",
+          "market": "SZ"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261209",
+          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】关山万重 一路向前"
+        },
+        {
+          "date": "20261207",
+          "title": "[视频]中共中央政治局召开会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作 中共中央总书记习近平主持会议"
+        },
+        {
+          "date": "20261206",
+          "title": "[视频]【新思想引领新征程】担负起新的文化使命 谱写文艺事业繁荣发展新篇章"
+        },
+        {
+          "date": "20261205",
+          "title": "[视频]夯实粮食丰产基础 高标准农田加紧建设"
+        },
+        {
+          "date": "20261205",
+          "title": "[视频]国际联播快讯"
+        }
+      ]
+    },
+    {
+      "sector": "基建投资",
+      "score": 60,
+      "week_count": 22,
+      "prev_count": 19,
+      "trend": "+16%",
+      "policy_level": "中央政治局",
+      "intensity_level": "results",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "601186",
+          "name": "中国铁建",
+          "market": "SH"
+        },
+        {
+          "code": "601800",
+          "name": "中国交建",
+          "market": "SH"
+        },
+        {
+          "code": "601669",
+          "name": "中国电建",
+          "market": "SH"
+        },
+        {
+          "code": "601390",
+          "name": "中国中铁",
+          "market": "SH"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261209",
+          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】关山万重 一路向前"
+        },
+        {
+          "date": "20261209",
+          "title": "[视频]联播快讯"
+        },
+        {
+          "date": "20261208",
+          "title": "[视频]习近平在中国文联第十二次全国代表大会 中国作协第十一次全国代表大会开幕式上强调 坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面"
+        },
+        {
+          "date": "20261208",
+          "title": "[视频]赵乐际同智利参议长会谈"
+        },
+        {
+          "date": "20261206",
+          "title": "[视频]【铸牢共同体 中华一家亲】云南：心手相牵绘就幸福新画卷"
+        }
+      ]
+    },
+    {
+      "sector": "银行金融",
+      "score": 59,
+      "week_count": 6,
+      "prev_count": 6,
+      "trend": "+0%",
+      "policy_level": "国务院",
+      "intensity_level": "results",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "601398",
+          "name": "工商银行",
+          "market": "SH"
+        },
+        {
+          "code": "600036",
+          "name": "招商银行",
+          "market": "SH"
+        },
+        {
+          "code": "601166",
+          "name": "兴业银行",
+          "market": "SH"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261209",
+          "title": "[视频]联播快讯"
+        },
+        {
+          "date": "20261207",
+          "title": "[视频]中共中央政治局召开会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作 中共中央总书记习近平主持会议"
+        },
+        {
+          "date": "20261206",
+          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】服务业扩能提质 拓展经济增长新空间"
+        },
+        {
+          "date": "20261205",
+          "title": "[视频]国际联播快讯"
+        },
+        {
+          "date": "20261203",
+          "title": "[视频]中老铁路开通五年 “黄金大通道”效应持续显现"
+        }
+      ]
+    },
+    {
+      "sector": "消费",
+      "score": 59,
+      "week_count": 13,
+      "prev_count": 11,
+      "trend": "+18%",
+      "policy_level": "国务院",
+      "intensity_level": "results",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "600519",
+          "name": "贵州茅台",
+          "market": "SH"
+        },
+        {
+          "code": "000858",
+          "name": "五粮液",
+          "market": "SZ"
+        },
+        {
+          "code": "601888",
+          "name": "中国中免",
+          "market": "SH"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261209",
+          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】关山万重 一路向前"
+        },
+        {
+          "date": "20261209",
+          "title": "[视频]11月份全国居民消费价格指数温和上涨"
+        },
+        {
+          "date": "20261207",
+          "title": "[视频]中共中央政治局召开会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作 中共中央总书记习近平主持会议"
+        },
+        {
+          "date": "20261207",
+          "title": "[视频]征求对经济工作的意见和建议 中共中央召开党外人士座谈会 习近平主持并发表重要讲话"
+        },
+        {
+          "date": "20261206",
+          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】服务业扩能提质 拓展经济增长新空间"
         }
       ]
     },
@@ -693,116 +800,13 @@
       ]
     },
     {
-      "sector": "石油能源",
-      "score": 56,
-      "week_count": 7,
-      "prev_count": 6,
-      "trend": "+17%",
-      "policy_level": "",
-      "intensity_level": "intensive",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "601857",
-          "name": "中国石油",
-          "market": "SH"
-        },
-        {
-          "code": "600028",
-          "name": "中国石化",
-          "market": "SH"
-        },
-        {
-          "code": "600938",
-          "name": "中国海油",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261207",
-          "title": "[视频]国际联播快讯"
-        },
-        {
-          "date": "20261206",
-          "title": "[视频]伊朗外长：“非战非和”的局面是不可接受的"
-        },
-        {
-          "date": "20261206",
-          "title": "[视频]国际联播快讯"
-        },
-        {
-          "date": "20261205",
-          "title": "[视频]美媒称美军F-16战机在霍尔木兹海峡附近坠毁 伊朗称美军战机“误击”导致坠毁"
-        },
-        {
-          "date": "20261204",
-          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化"
-        }
-      ]
-    },
-    {
-      "sector": "新能源",
-      "score": 51,
-      "week_count": 11,
-      "prev_count": 13,
-      "trend": "+-15%",
-      "policy_level": "",
-      "intensity_level": "intensive",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "601012",
-          "name": "隆基绿能",
-          "market": "SH"
-        },
-        {
-          "code": "300274",
-          "name": "阳光电源",
-          "market": "SZ"
-        },
-        {
-          "code": "600905",
-          "name": "三峡能源",
-          "market": "SH"
-        },
-        {
-          "code": "002459",
-          "name": "晶澳科技",
-          "market": "SZ"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261208",
-          "title": "[视频]习近平同冰岛总统就中冰建交55周年互致贺电"
-        },
-        {
-          "date": "20261208",
-          "title": "[视频]赵乐际同智利参议长会谈"
-        },
-        {
-          "date": "20261207",
-          "title": "[视频]国内联播快讯"
-        },
-        {
-          "date": "20261206",
-          "title": "[视频]我国电力装备出口结构持续优化"
-        },
-        {
-          "date": "20261205",
-          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】全国统一大市场建设向纵深推进"
-        }
-      ]
-    },
-    {
       "sector": "医药",
-      "score": 46,
-      "week_count": 4,
-      "prev_count": 10,
-      "trend": "+-60%",
-      "policy_level": "",
-      "intensity_level": "intensive",
+      "score": 55,
+      "week_count": 6,
+      "prev_count": 8,
+      "trend": "+-25%",
+      "policy_level": "中央政治局",
+      "intensity_level": "results",
       "is_first": false,
       "stocks": [
         {
@@ -823,6 +827,14 @@
       ],
       "trigger_articles": [
         {
+          "date": "20261209",
+          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】关山万重 一路向前"
+        },
+        {
+          "date": "20261209",
+          "title": "[视频]联播快讯"
+        },
+        {
           "date": "20261205",
           "title": "[视频]【勇毅前行开新局——2026年中国经济回望】全国统一大市场建设向纵深推进"
         },
@@ -840,8 +852,8 @@
       "sector": "钢铁",
       "score": 31,
       "week_count": 1,
-      "prev_count": 3,
-      "trend": "+-67%",
+      "prev_count": 2,
+      "trend": "+-50%",
       "policy_level": "",
       "intensity_level": "intensive",
       "is_first": false,
