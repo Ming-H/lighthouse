@@ -29,12 +29,12 @@ jobs:
       HUGO_VERSION: 0.155.0
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           submodules: recursive  # 必须拉 PaperMod 主题，否则 Hugo 构建出残站、自部署会打挂线上
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.12'
 
@@ -105,15 +105,20 @@ jobs:
 
       - name: Upload Pages artifact
         if: steps.commit.outputs.committed == 'true'
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: ./site/public
 
       - name: Deploy to GitHub Pages
         if: steps.commit.outputs.committed == 'true'
         id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
         continue-on-error: true
+      - name: Wait for artifact visibility
+        # 2026-12-11 故障复盘：artifact 上传成功但 deploy-pages 立即查询偶发不可见
+        # （GitHub 元数据传播延迟），零间隔重试撞进同一个不可见窗口必挂。等 45s 再试。
+        if: steps.commit.outputs.committed == 'true' && steps.deploy.outcome == 'failure'
+        run: sleep 45
       - name: Retry deploy on failure
         if: steps.commit.outputs.committed == 'true' && steps.deploy.outcome == 'failure'
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

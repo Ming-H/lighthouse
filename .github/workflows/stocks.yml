@@ -24,12 +24,12 @@ jobs:
       HUGO_VERSION: 0.155.0
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           submodules: recursive
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.12'
 
@@ -59,14 +59,19 @@ jobs:
           git push
 
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: ./site/public
 
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
         continue-on-error: true
+      - name: Wait for artifact visibility
+        # artifact 上传成功但 deploy-pages 立即查询偶发不可见（GitHub 元数据传播延迟），
+        # 零间隔重试撞同一个窗口必挂。等 45s 再试（2026-12-11 moneyflow 故障同款）。
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 45
       - name: Retry deploy on failure
         if: steps.deployment.outcome == 'failure'
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

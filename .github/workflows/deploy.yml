@@ -26,7 +26,7 @@ jobs:
       HUGO_VERSION: 0.155.0
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           submodules: recursive
           fetch-depth: 0
@@ -39,13 +39,13 @@ jobs:
 
       - name: Setup Pages
         id: pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Build
         run: hugo --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: ./site/public
 
@@ -58,8 +58,15 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
         continue-on-error: true
+      - name: Wait for artifact visibility
+        # artifact 上传成功但 deploy-pages 立即查询偶发不可见（GitHub 元数据传播延迟），
+        # 零间隔重试撞同一个窗口必挂。等 45s 再试（2026-12-11 moneyflow 故障同款）。
+        # 注意：本 job 无 checkout，必须显式覆盖全局 working-directory（site/ 在此不存在）。
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 45
+        working-directory: ${{ github.workspace }}
       - name: Retry deploy on failure
         if: steps.deployment.outcome == 'failure'
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
