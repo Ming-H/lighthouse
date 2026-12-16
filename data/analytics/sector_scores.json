@@ -1,12 +1,12 @@
 {
-  "date": "20261215",
+  "date": "20261216",
   "scores": [
     {
       "sector": "医药",
-      "score": 75,
+      "score": 70,
       "week_count": 15,
-      "prev_count": 4,
-      "trend": "+275%",
+      "prev_count": 6,
+      "trend": "+150%",
       "policy_level": "中央政治局",
       "intensity_level": "results",
       "is_first": false,
@@ -29,6 +29,10 @@
       ],
       "trigger_articles": [
         {
+          "date": "20261216",
+          "title": "[视频]国内联播快讯"
+        },
+        {
           "date": "20261215",
           "title": "[视频]习近平会见英国首相"
         },
@@ -43,19 +47,118 @@
         {
           "date": "20261215",
           "title": "[视频]国际联播快讯"
+        }
+      ]
+    },
+    {
+      "sector": "消费",
+      "score": 65,
+      "week_count": 21,
+      "prev_count": 13,
+      "trend": "+62%",
+      "policy_level": "中央政治局",
+      "intensity_level": "results",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "600519",
+          "name": "贵州茅台",
+          "market": "SH"
+        },
+        {
+          "code": "000858",
+          "name": "五粮液",
+          "market": "SZ"
+        },
+        {
+          "code": "601888",
+          "name": "中国中免",
+          "market": "SH"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261216",
+          "title": "[视频]国内联播快讯"
+        },
+        {
+          "date": "20261215",
+          "title": "[视频]11月份国民经济运行总体平稳 向新向优态势明显"
         },
         {
           "date": "20261214",
-          "title": "[视频]刘国中赶赴甘肃、宁夏指导抗震救灾工作"
+          "title": "[视频]习近平会见欧洲理事会主席、欧盟委员会主席"
+        },
+        {
+          "date": "20261214",
+          "title": "[视频]2027年1月1日起我国对消费税部分品目征收环节进行调整"
+        },
+        {
+          "date": "20261212",
+          "title": "[视频]多项举措推动经济持续向新向优向好"
+        }
+      ]
+    },
+    {
+      "sector": "新能源",
+      "score": 60,
+      "week_count": 13,
+      "prev_count": 13,
+      "trend": "+0%",
+      "policy_level": "中央政治局",
+      "intensity_level": "results",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "601012",
+          "name": "隆基绿能",
+          "market": "SH"
+        },
+        {
+          "code": "300274",
+          "name": "阳光电源",
+          "market": "SZ"
+        },
+        {
+          "code": "600905",
+          "name": "三峡能源",
+          "market": "SH"
+        },
+        {
+          "code": "002459",
+          "name": "晶澳科技",
+          "market": "SZ"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261216",
+          "title": "[视频]习近平继续出席二十国集团领导人第二十一次峰会"
+        },
+        {
+          "date": "20261216",
+          "title": "[视频]《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》"
+        },
+        {
+          "date": "20261215",
+          "title": "[视频]习近平会见英国首相"
+        },
+        {
+          "date": "20261214",
+          "title": "[视频]共建“一带一路”国家能源合作成果丰硕"
+        },
+        {
+          "date": "20261214",
+          "title": "[视频]我国加速推进人工智能赋能科学研究"
         }
       ]
     },
     {
       "sector": "银行金融",
-      "score": 65,
-      "week_count": 10,
+      "score": 60,
+      "week_count": 8,
       "prev_count": 6,
-      "trend": "+67%",
+      "trend": "+33%",
       "policy_level": "中央政治局",
       "intensity_level": "results",
       "is_first": false,
@@ -88,166 +191,15 @@
         {
           "date": "20261210",
           "title": "[视频]中央经济工作会议在北京举行"
-        },
-        {
-          "date": "20261209",
-          "title": "[视频]联播快讯"
-        }
-      ]
-    },
-    {
-      "sector": "消费",
-      "score": 65,
-      "week_count": 23,
-      "prev_count": 13,
-      "trend": "+77%",
-      "policy_level": "中央政治局",
-      "intensity_level": "results",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "600519",
-          "name": "贵州茅台",
-          "market": "SH"
-        },
-        {
-          "code": "000858",
-          "name": "五粮液",
-          "market": "SZ"
-        },
-        {
-          "code": "601888",
-          "name": "中国中免",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261215",
-          "title": "[视频]11月份国民经济运行总体平稳 向新向优态势明显"
-        },
-        {
-          "date": "20261214",
-          "title": "[视频]习近平会见欧洲理事会主席、欧盟委员会主席"
-        },
-        {
-          "date": "20261214",
-          "title": "[视频]2027年1月1日起我国对消费税部分品目征收环节进行调整"
-        },
-        {
-          "date": "20261212",
-          "title": "[视频]多项举措推动经济持续向新向优向好"
-        },
-        {
-          "date": "20261212",
-          "title": "[视频]我国北斗产业应用规模持续拓展"
-        }
-      ]
-    },
-    {
-      "sector": "外贸",
-      "score": 60,
-      "week_count": 35,
-      "prev_count": 31,
-      "trend": "+13%",
-      "policy_level": "中央政治局",
-      "intensity_level": "results",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "601872",
-          "name": "招商港口",
-          "market": "SH"
-        },
-        {
-          "code": "600018",
-          "name": "上港集团",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261215",
-          "title": "[视频]习近平出席二十国集团领导人第二十一次峰会并发表重要讲话"
-        },
-        {
-          "date": "20261215",
-          "title": "[视频]习近平会见法国总统"
-        },
-        {
-          "date": "20261215",
-          "title": "[视频]习近平会见英国首相"
-        },
-        {
-          "date": "20261214",
-          "title": "[视频]习近平会见德国总理"
-        },
-        {
-          "date": "20261214",
-          "title": "[视频]习近平会见欧洲理事会主席、欧盟委员会主席"
-        }
-      ]
-    },
-    {
-      "sector": "新能源",
-      "score": 60,
-      "week_count": 14,
-      "prev_count": 11,
-      "trend": "+27%",
-      "policy_level": "中央政治局",
-      "intensity_level": "results",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "601012",
-          "name": "隆基绿能",
-          "market": "SH"
-        },
-        {
-          "code": "300274",
-          "name": "阳光电源",
-          "market": "SZ"
-        },
-        {
-          "code": "600905",
-          "name": "三峡能源",
-          "market": "SH"
-        },
-        {
-          "code": "002459",
-          "name": "晶澳科技",
-          "market": "SZ"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261215",
-          "title": "[视频]习近平会见英国首相"
-        },
-        {
-          "date": "20261214",
-          "title": "[视频]共建“一带一路”国家能源合作成果丰硕"
-        },
-        {
-          "date": "20261214",
-          "title": "[视频]我国加速推进人工智能赋能科学研究"
-        },
-        {
-          "date": "20261212",
-          "title": "[视频]我国北斗产业应用规模持续拓展"
-        },
-        {
-          "date": "20261211",
-          "title": "[视频]我国风电产业加快向深远海挺进"
         }
       ]
     },
     {
       "sector": "基建投资",
       "score": 60,
-      "week_count": 26,
+      "week_count": 25,
       "prev_count": 22,
-      "trend": "+18%",
+      "trend": "+14%",
       "policy_level": "中央政治局",
       "intensity_level": "results",
       "is_first": false,
@@ -275,6 +227,10 @@
       ],
       "trigger_articles": [
         {
+          "date": "20261216",
+          "title": "[视频]习近平继续出席二十国集团领导人第二十一次峰会"
+        },
+        {
           "date": "20261215",
           "title": "[视频]赵乐际对阿尔及利亚进行正式友好访问"
         },
@@ -289,10 +245,109 @@
         {
           "date": "20261214",
           "title": "[视频]刘国中赶赴甘肃、宁夏指导抗震救灾工作"
+        }
+      ]
+    },
+    {
+      "sector": "AI人工智能",
+      "score": 55,
+      "week_count": 21,
+      "prev_count": 29,
+      "trend": "+-28%",
+      "policy_level": "中央政治局",
+      "intensity_level": "results",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "002230",
+          "name": "科大讯飞",
+          "market": "SZ"
         },
         {
-          "date": "20261214",
-          "title": "[视频]会宁5.8级地震抢险救援工作加紧进行"
+          "code": "688787",
+          "name": "海天瑞声",
+          "market": "SH"
+        },
+        {
+          "code": "300454",
+          "name": "深信服",
+          "market": "SZ"
+        },
+        {
+          "code": "688041",
+          "name": "海光信息",
+          "market": "SH"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261216",
+          "title": "[视频]习近平继续出席二十国集团领导人第二十一次峰会"
+        },
+        {
+          "date": "20261216",
+          "title": "[视频]习近平会见巴西总统"
+        },
+        {
+          "date": "20261216",
+          "title": "[视频]《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》"
+        },
+        {
+          "date": "20261215",
+          "title": "[视频]习近平会见法国总统"
+        },
+        {
+          "date": "20261215",
+          "title": "[视频]习近平会见英国首相"
+        }
+      ]
+    },
+    {
+      "sector": "农业",
+      "score": 55,
+      "week_count": 14,
+      "prev_count": 19,
+      "trend": "+-26%",
+      "policy_level": "中央政治局",
+      "intensity_level": "results",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "600598",
+          "name": "北大荒",
+          "market": "SH"
+        },
+        {
+          "code": "000998",
+          "name": "隆平高科",
+          "market": "SZ"
+        },
+        {
+          "code": "300498",
+          "name": "温氏股份",
+          "market": "SZ"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261216",
+          "title": "[视频]李强在安徽、河南调研"
+        },
+        {
+          "date": "20261215",
+          "title": "[视频]赵乐际对阿尔及利亚进行正式友好访问"
+        },
+        {
+          "date": "20261213",
+          "title": "[视频]设施农业助力冬季农产品稳产保供"
+        },
+        {
+          "date": "20261213",
+          "title": "[视频]我国多地低温雨雪冰冻天气持续"
+        },
+        {
+          "date": "20261212",
+          "title": "[视频]我国北斗产业应用规模持续拓展"
         }
       ]
     },
@@ -335,97 +390,11 @@
       ]
     },
     {
-      "sector": "AI人工智能",
-      "score": 55,
-      "week_count": 23,
-      "prev_count": 28,
-      "trend": "+-18%",
-      "policy_level": "中央政治局",
-      "intensity_level": "results",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "002230",
-          "name": "科大讯飞",
-          "market": "SZ"
-        },
-        {
-          "code": "688787",
-          "name": "海天瑞声",
-          "market": "SH"
-        },
-        {
-          "code": "300454",
-          "name": "深信服",
-          "market": "SZ"
-        },
-        {
-          "code": "688041",
-          "name": "海光信息",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261215",
-          "title": "[视频]习近平会见法国总统"
-        },
-        {
-          "date": "20261215",
-          "title": "[视频]习近平会见英国首相"
-        },
-        {
-          "date": "20261215",
-          "title": "[视频]赵乐际对阿尔及利亚进行正式友好访问"
-        },
-        {
-          "date": "20261214",
-          "title": "[视频]习近平会见欧洲理事会主席、欧盟委员会主席"
-        },
-        {
-          "date": "20261214",
-          "title": "[视频]我国加速推进人工智能赋能科学研究"
-        }
-      ]
-    },
-    {
-      "sector": "煤炭",
-      "score": 55,
-      "week_count": 2,
-      "prev_count": 1,
-      "trend": "+100%",
-      "policy_level": "中央政治局",
-      "intensity_level": "results",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "601088",
-          "name": "中国神华",
-          "market": "SH"
-        },
-        {
-          "code": "601898",
-          "name": "中煤能源",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261210",
-          "title": "[视频]中央经济工作会议在北京举行"
-        },
-        {
-          "date": "20261209",
-          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】关山万重 一路向前"
-        }
-      ]
-    },
-    {
       "sector": "军工",
       "score": 55,
-      "week_count": 8,
+      "week_count": 9,
       "prev_count": 17,
-      "trend": "+-53%",
+      "trend": "+-47%",
       "policy_level": "中央政治局",
       "intensity_level": "results",
       "is_first": false,
@@ -453,6 +422,14 @@
       ],
       "trigger_articles": [
         {
+          "date": "20261216",
+          "title": "[视频]习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统致慰问电"
+        },
+        {
+          "date": "20261216",
+          "title": "[视频]国际联播快讯"
+        },
+        {
           "date": "20261215",
           "title": "[视频]会宁5.8级地震抗震救灾工作有序推进"
         },
@@ -463,72 +440,59 @@
         {
           "date": "20261213",
           "title": "[视频]日本民众举行集会 呼吁高市政权反省侵略历史"
-        },
-        {
-          "date": "20261213",
-          "title": "[视频]国际联播快讯"
-        },
-        {
-          "date": "20261212",
-          "title": "[视频]国际联播快讯"
         }
       ]
     },
     {
-      "sector": "农业",
+      "sector": "外贸",
       "score": 55,
-      "week_count": 13,
-      "prev_count": 19,
-      "trend": "+-32%",
+      "week_count": 28,
+      "prev_count": 38,
+      "trend": "+-26%",
       "policy_level": "中央政治局",
       "intensity_level": "results",
       "is_first": false,
       "stocks": [
         {
-          "code": "600598",
-          "name": "北大荒",
+          "code": "601872",
+          "name": "招商港口",
           "market": "SH"
         },
         {
-          "code": "000998",
-          "name": "隆平高科",
-          "market": "SZ"
-        },
-        {
-          "code": "300498",
-          "name": "温氏股份",
-          "market": "SZ"
+          "code": "600018",
+          "name": "上港集团",
+          "market": "SH"
         }
       ],
       "trigger_articles": [
         {
+          "date": "20261216",
+          "title": "[视频]习近平出席美国总统举行的晚宴"
+        },
+        {
+          "date": "20261216",
+          "title": "[视频]习近平会见巴西总统"
+        },
+        {
           "date": "20261215",
-          "title": "[视频]赵乐际对阿尔及利亚进行正式友好访问"
+          "title": "[视频]习近平出席二十国集团领导人第二十一次峰会并发表重要讲话"
         },
         {
-          "date": "20261213",
-          "title": "[视频]设施农业助力冬季农产品稳产保供"
+          "date": "20261215",
+          "title": "[视频]习近平会见法国总统"
         },
         {
-          "date": "20261213",
-          "title": "[视频]我国多地低温雨雪冰冻天气持续"
-        },
-        {
-          "date": "20261212",
-          "title": "[视频]我国北斗产业应用规模持续拓展"
-        },
-        {
-          "date": "20261211",
-          "title": "[视频]我国粮食再获丰收 连续三年产量超过1.4万亿斤"
+          "date": "20261215",
+          "title": "[视频]习近平会见英国首相"
         }
       ]
     },
     {
       "sector": "石油能源",
-      "score": 55,
-      "week_count": 6,
-      "prev_count": 7,
-      "trend": "+-14%",
+      "score": 45,
+      "week_count": 3,
+      "prev_count": 10,
+      "trend": "+-70%",
       "policy_level": "中央政治局",
       "intensity_level": "results",
       "is_first": false,
@@ -561,10 +525,6 @@
         {
           "date": "20261210",
           "title": "[视频]中央经济工作会议在北京举行"
-        },
-        {
-          "date": "20261209",
-          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】关山万重 一路向前"
         }
       ]
     },
@@ -602,13 +562,41 @@
       ]
     },
     {
-      "sector": "机器人",
-      "score": 40,
-      "week_count": 2,
-      "prev_count": 10,
-      "trend": "+-80%",
+      "sector": "煤炭",
+      "score": 35,
+      "week_count": 1,
+      "prev_count": 2,
+      "trend": "+-50%",
       "policy_level": "中央政治局",
       "intensity_level": "results",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "601088",
+          "name": "中国神华",
+          "market": "SH"
+        },
+        {
+          "code": "601898",
+          "name": "中煤能源",
+          "market": "SH"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261210",
+          "title": "[视频]中央经济工作会议在北京举行"
+        }
+      ]
+    },
+    {
+      "sector": "机器人",
+      "score": 31,
+      "week_count": 1,
+      "prev_count": 10,
+      "trend": "+-90%",
+      "policy_level": "",
+      "intensity_level": "intensive",
       "is_first": false,
       "stocks": [
         {
@@ -636,48 +624,6 @@
         {
           "date": "20261214",
           "title": "[视频]我国加速推进人工智能赋能科学研究"
-        },
-        {
-          "date": "20261209",
-          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】关山万重 一路向前"
-        }
-      ]
-    },
-    {
-      "sector": "半导体",
-      "score": 31,
-      "week_count": 1,
-      "prev_count": 3,
-      "trend": "+-67%",
-      "policy_level": "",
-      "intensity_level": "intensive",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "688981",
-          "name": "中芯国际",
-          "market": "SH"
-        },
-        {
-          "code": "002049",
-          "name": "紫光国微",
-          "market": "SZ"
-        },
-        {
-          "code": "603501",
-          "name": "韦尔股份",
-          "market": "SH"
-        },
-        {
-          "code": "688012",
-          "name": "中微公司",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261212",
-          "title": "[视频]国内联播快讯"
         }
       ]
     },
@@ -711,6 +657,48 @@
         {
           "date": "20261210",
           "title": "[视频]我国汽车1—11月出口量首次突破千万辆"
+        }
+      ]
+    },
+    {
+      "sector": "半导体",
+      "score": 27,
+      "week_count": 2,
+      "prev_count": 3,
+      "trend": "+-33%",
+      "policy_level": "",
+      "intensity_level": "results",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "688981",
+          "name": "中芯国际",
+          "market": "SH"
+        },
+        {
+          "code": "002049",
+          "name": "紫光国微",
+          "market": "SZ"
+        },
+        {
+          "code": "603501",
+          "name": "韦尔股份",
+          "market": "SH"
+        },
+        {
+          "code": "688012",
+          "name": "中微公司",
+          "market": "SH"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261216",
+          "title": "[视频]习近平出席美国总统举行的晚宴"
+        },
+        {
+          "date": "20261212",
+          "title": "[视频]国内联播快讯"
         }
       ]
     },
