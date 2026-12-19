@@ -1,12 +1,12 @@
 {
-  "date": "20261218",
+  "date": "20261219",
   "scores": [
     {
       "sector": "医药",
       "score": 79,
       "week_count": 16,
-      "prev_count": 6,
-      "trend": "+167%",
+      "prev_count": 8,
+      "trend": "+100%",
       "policy_level": "中央政治局",
       "intensity_level": "intensive",
       "is_first": false,
@@ -29,6 +29,14 @@
       ],
       "trigger_articles": [
         {
+          "date": "20261219",
+          "title": "[视频]李强主持召开国务院常务会议"
+        },
+        {
+          "date": "20261219",
+          "title": "[视频]国内联播快讯"
+        },
+        {
           "date": "20261218",
           "title": "[视频]中央军委主席习近平签署命令 发布《军队卫生条例》"
         },
@@ -39,126 +47,15 @@
         {
           "date": "20261216",
           "title": "[视频]国内联播快讯"
-        },
-        {
-          "date": "20261215",
-          "title": "[视频]习近平会见英国首相"
-        },
-        {
-          "date": "20261215",
-          "title": "[视频]赵乐际对阿尔及利亚进行正式友好访问"
-        }
-      ]
-    },
-    {
-      "sector": "基建投资",
-      "score": 69,
-      "week_count": 23,
-      "prev_count": 21,
-      "trend": "+10%",
-      "policy_level": "中央政治局",
-      "intensity_level": "intensive",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "601186",
-          "name": "中国铁建",
-          "market": "SH"
-        },
-        {
-          "code": "601800",
-          "name": "中国交建",
-          "market": "SH"
-        },
-        {
-          "code": "601669",
-          "name": "中国电建",
-          "market": "SH"
-        },
-        {
-          "code": "601390",
-          "name": "中国中铁",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261218",
-          "title": "[视频]国际联播快讯"
-        },
-        {
-          "date": "20261217",
-          "title": "[视频]习近平圆满结束出席二十国集团领导人第二十一次峰会"
-        },
-        {
-          "date": "20261217",
-          "title": "[视频]国内联播快讯"
-        },
-        {
-          "date": "20261216",
-          "title": "[视频]习近平继续出席二十国集团领导人第二十一次峰会"
-        },
-        {
-          "date": "20261215",
-          "title": "[视频]赵乐际对阿尔及利亚进行正式友好访问"
-        }
-      ]
-    },
-    {
-      "sector": "农业",
-      "score": 65,
-      "week_count": 23,
-      "prev_count": 15,
-      "trend": "+53%",
-      "policy_level": "中央政治局",
-      "intensity_level": "results",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "600598",
-          "name": "北大荒",
-          "market": "SH"
-        },
-        {
-          "code": "000998",
-          "name": "隆平高科",
-          "market": "SZ"
-        },
-        {
-          "code": "300498",
-          "name": "温氏股份",
-          "market": "SZ"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261218",
-          "title": "[视频]中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示"
-        },
-        {
-          "date": "20261218",
-          "title": "[视频]人民日报社论：持续筑牢发展基础，推动农业农村现代化"
-        },
-        {
-          "date": "20261218",
-          "title": "[视频]国内联播快讯"
-        },
-        {
-          "date": "20261217",
-          "title": "[视频]【新思想引领新征程】我国不断提升农业综合产能和质量效益"
-        },
-        {
-          "date": "20261216",
-          "title": "[视频]李强在安徽、河南调研"
         }
       ]
     },
     {
       "sector": "军工",
-      "score": 65,
-      "week_count": 12,
-      "prev_count": 12,
-      "trend": "+0%",
+      "score": 70,
+      "week_count": 15,
+      "prev_count": 8,
+      "trend": "+88%",
       "policy_level": "央行",
       "intensity_level": "intensive",
       "is_first": false,
@@ -186,8 +83,111 @@
       ],
       "trigger_articles": [
         {
+          "date": "20261219",
+          "title": "[视频]日本民众集会反对政府修订“安保三文件”"
+        },
+        {
+          "date": "20261219",
+          "title": "[视频]韩国召见日方外交人员 抗议日本新版安保文件不当主张"
+        },
+        {
+          "date": "20261219",
+          "title": "[视频]国际联播快讯"
+        },
+        {
           "date": "20261218",
           "title": "[视频]日本政府今天通过新版“安保三文件” “再军事化”动向遭批评"
+        },
+        {
+          "date": "20261218",
+          "title": "[视频]国际联播快讯"
+        }
+      ]
+    },
+    {
+      "sector": "农业",
+      "score": 70,
+      "week_count": 26,
+      "prev_count": 11,
+      "trend": "+136%",
+      "policy_level": "中央政治局",
+      "intensity_level": "results",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "600598",
+          "name": "北大荒",
+          "market": "SH"
+        },
+        {
+          "code": "000998",
+          "name": "隆平高科",
+          "market": "SZ"
+        },
+        {
+          "code": "300498",
+          "name": "温氏股份",
+          "market": "SZ"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261219",
+          "title": "[视频]不断推动农业农村现代化迈出坚实步伐——习近平总书记对做好“三农”工作作出的重要指示引发热烈反响"
+        },
+        {
+          "date": "20261219",
+          "title": "[视频]7400多万亩高标准农田建设任务加快推进"
+        },
+        {
+          "date": "20261218",
+          "title": "[视频]中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示"
+        },
+        {
+          "date": "20261218",
+          "title": "[视频]人民日报社论：持续筑牢发展基础，推动农业农村现代化"
+        },
+        {
+          "date": "20261218",
+          "title": "[视频]国内联播快讯"
+        }
+      ]
+    },
+    {
+      "sector": "基建投资",
+      "score": 69,
+      "week_count": 20,
+      "prev_count": 19,
+      "trend": "+5%",
+      "policy_level": "中央政治局",
+      "intensity_level": "intensive",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "601186",
+          "name": "中国铁建",
+          "market": "SH"
+        },
+        {
+          "code": "601800",
+          "name": "中国交建",
+          "market": "SH"
+        },
+        {
+          "code": "601669",
+          "name": "中国电建",
+          "market": "SH"
+        },
+        {
+          "code": "601390",
+          "name": "中国中铁",
+          "market": "SH"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261219",
+          "title": "[视频]国际联播快讯"
         },
         {
           "date": "20261218",
@@ -195,53 +195,7 @@
         },
         {
           "date": "20261217",
-          "title": "[视频]国际联播快讯"
-        },
-        {
-          "date": "20261216",
-          "title": "[视频]习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统致慰问电"
-        },
-        {
-          "date": "20261216",
-          "title": "[视频]国际联播快讯"
-        }
-      ]
-    },
-    {
-      "sector": "AI人工智能",
-      "score": 61,
-      "week_count": 19,
-      "prev_count": 23,
-      "trend": "+-17%",
-      "policy_level": "国家发改委",
-      "intensity_level": "intensive",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "002230",
-          "name": "科大讯飞",
-          "market": "SZ"
-        },
-        {
-          "code": "688787",
-          "name": "海天瑞声",
-          "market": "SH"
-        },
-        {
-          "code": "300454",
-          "name": "深信服",
-          "market": "SZ"
-        },
-        {
-          "code": "688041",
-          "name": "海光信息",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261218",
-          "title": "[视频]工业经济平稳增长 高端制造支撑明显"
+          "title": "[视频]习近平圆满结束出席二十国集团领导人第二十一次峰会"
         },
         {
           "date": "20261217",
@@ -250,72 +204,52 @@
         {
           "date": "20261216",
           "title": "[视频]习近平继续出席二十国集团领导人第二十一次峰会"
-        },
-        {
-          "date": "20261216",
-          "title": "[视频]习近平会见巴西总统"
-        },
-        {
-          "date": "20261216",
-          "title": "[视频]《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》"
         }
       ]
     },
     {
-      "sector": "消费",
-      "score": 61,
-      "week_count": 12,
-      "prev_count": 20,
-      "trend": "+-40%",
-      "policy_level": "国家发改委",
-      "intensity_level": "intensive",
-      "is_first": false,
+      "sector": "黄金",
+      "score": 65,
+      "week_count": 2,
+      "prev_count": 0,
+      "trend": "NEW",
+      "policy_level": "",
+      "intensity_level": "advancing",
+      "is_first": true,
       "stocks": [
         {
-          "code": "600519",
-          "name": "贵州茅台",
+          "code": "600547",
+          "name": "山东黄金",
           "market": "SH"
         },
         {
-          "code": "000858",
-          "name": "五粮液",
+          "code": "600489",
+          "name": "中金黄金",
+          "market": "SH"
+        },
+        {
+          "code": "002155",
+          "name": "湖南黄金",
           "market": "SZ"
-        },
-        {
-          "code": "601888",
-          "name": "中国中免",
-          "market": "SH"
         }
       ],
       "trigger_articles": [
         {
-          "date": "20261217",
-          "title": "[视频]国内联播快讯"
+          "date": "20261218",
+          "title": "[视频]电视专题片《运筹帷幄谋大势 自信从容显担当——习近平主席赴美国出席二十国集团领导人第二十一次峰会纪实》今晚播出"
         },
         {
-          "date": "20261216",
-          "title": "[视频]国内联播快讯"
-        },
-        {
-          "date": "20261215",
-          "title": "[视频]11月份国民经济运行总体平稳 向新向优态势明显"
-        },
-        {
-          "date": "20261214",
-          "title": "[视频]习近平会见欧洲理事会主席、欧盟委员会主席"
-        },
-        {
-          "date": "20261214",
-          "title": "[视频]2027年1月1日起我国对消费税部分品目征收环节进行调整"
+          "date": "20261213",
+          "title": "[视频]【新思想引领新征程】笃行多边主义 建设共同发展的公正世界"
         }
       ]
     },
     {
       "sector": "银行金融",
-      "score": 60,
-      "week_count": 8,
-      "prev_count": 10,
-      "trend": "+-20%",
+      "score": 65,
+      "week_count": 11,
+      "prev_count": 9,
+      "trend": "+22%",
       "policy_level": "央行",
       "intensity_level": "intensive",
       "is_first": false,
@@ -338,6 +272,10 @@
       ],
       "trigger_articles": [
         {
+          "date": "20261219",
+          "title": "[视频]住房消费政策“组合拳”持续发力"
+        },
+        {
           "date": "20261218",
           "title": "[视频]国内联播快讯"
         },
@@ -348,6 +286,104 @@
         {
           "date": "20261215",
           "title": "[视频]国内联播快讯"
+        }
+      ]
+    },
+    {
+      "sector": "消费",
+      "score": 60,
+      "week_count": 9,
+      "prev_count": 24,
+      "trend": "+-62%",
+      "policy_level": "财政部",
+      "intensity_level": "intensive",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "600519",
+          "name": "贵州茅台",
+          "market": "SH"
+        },
+        {
+          "code": "000858",
+          "name": "五粮液",
+          "market": "SZ"
+        },
+        {
+          "code": "601888",
+          "name": "中国中免",
+          "market": "SH"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261219",
+          "title": "[视频]住房消费政策“组合拳”持续发力"
+        },
+        {
+          "date": "20261217",
+          "title": "[视频]国内联播快讯"
+        },
+        {
+          "date": "20261216",
+          "title": "[视频]国内联播快讯"
+        },
+        {
+          "date": "20261215",
+          "title": "[视频]11月份国民经济运行总体平稳 向新向优态势明显"
+        },
+        {
+          "date": "20261214",
+          "title": "[视频]习近平会见欧洲理事会主席、欧盟委员会主席"
+        }
+      ]
+    },
+    {
+      "sector": "石油能源",
+      "score": 60,
+      "week_count": 6,
+      "prev_count": 7,
+      "trend": "+-14%",
+      "policy_level": "财政部",
+      "intensity_level": "intensive",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "601857",
+          "name": "中国石油",
+          "market": "SH"
+        },
+        {
+          "code": "600028",
+          "name": "中国石化",
+          "market": "SH"
+        },
+        {
+          "code": "600938",
+          "name": "中国海油",
+          "market": "SH"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261219",
+          "title": "[视频]国内联播快讯"
+        },
+        {
+          "date": "20261219",
+          "title": "[视频]国际联播快讯"
+        },
+        {
+          "date": "20261218",
+          "title": "[视频]今年我国能源生产总量达52亿吨标准煤"
+        },
+        {
+          "date": "20261217",
+          "title": "[视频]国际联播快讯"
+        },
+        {
+          "date": "20261214",
+          "title": "[视频]共建“一带一路”国家能源合作成果丰硕"
         }
       ]
     },
@@ -390,55 +426,11 @@
       ]
     },
     {
-      "sector": "外贸",
-      "score": 51,
-      "week_count": 22,
-      "prev_count": 40,
-      "trend": "+-45%",
-      "policy_level": "财政部",
-      "intensity_level": "results",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "601872",
-          "name": "招商港口",
-          "market": "SH"
-        },
-        {
-          "code": "600018",
-          "name": "上港集团",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261218",
-          "title": "[视频]工业经济平稳增长 高端制造支撑明显"
-        },
-        {
-          "date": "20261218",
-          "title": "[视频]国际联播快讯"
-        },
-        {
-          "date": "20261217",
-          "title": "[视频]国际联播快讯"
-        },
-        {
-          "date": "20261216",
-          "title": "[视频]习近平出席美国总统举行的晚宴"
-        },
-        {
-          "date": "20261216",
-          "title": "[视频]习近平会见巴西总统"
-        }
-      ]
-    },
-    {
       "sector": "新能源",
       "score": 51,
-      "week_count": 11,
+      "week_count": 10,
       "prev_count": 18,
-      "trend": "+-39%",
+      "trend": "+-44%",
       "policy_level": "",
       "intensity_level": "intensive",
       "is_first": false,
@@ -488,39 +480,100 @@
       ]
     },
     {
-      "sector": "黄金",
-      "score": 45,
-      "week_count": 2,
-      "prev_count": 1,
-      "trend": "+100%",
-      "policy_level": "",
-      "intensity_level": "advancing",
+      "sector": "外贸",
+      "score": 51,
+      "week_count": 19,
+      "prev_count": 38,
+      "trend": "+-50%",
+      "policy_level": "财政部",
+      "intensity_level": "results",
       "is_first": false,
       "stocks": [
         {
-          "code": "600547",
-          "name": "山东黄金",
+          "code": "601872",
+          "name": "招商港口",
           "market": "SH"
         },
         {
-          "code": "600489",
-          "name": "中金黄金",
+          "code": "600018",
+          "name": "上港集团",
           "market": "SH"
-        },
-        {
-          "code": "002155",
-          "name": "湖南黄金",
-          "market": "SZ"
         }
       ],
       "trigger_articles": [
         {
-          "date": "20261218",
-          "title": "[视频]电视专题片《运筹帷幄谋大势 自信从容显担当——习近平主席赴美国出席二十国集团领导人第二十一次峰会纪实》今晚播出"
+          "date": "20261219",
+          "title": "[视频]赵乐际对印度尼西亚进行正式友好访问"
         },
         {
-          "date": "20261213",
-          "title": "[视频]【新思想引领新征程】笃行多边主义 建设共同发展的公正世界"
+          "date": "20261218",
+          "title": "[视频]工业经济平稳增长 高端制造支撑明显"
+        },
+        {
+          "date": "20261218",
+          "title": "[视频]国际联播快讯"
+        },
+        {
+          "date": "20261217",
+          "title": "[视频]国际联播快讯"
+        },
+        {
+          "date": "20261216",
+          "title": "[视频]习近平出席美国总统举行的晚宴"
+        }
+      ]
+    },
+    {
+      "sector": "AI人工智能",
+      "score": 51,
+      "week_count": 14,
+      "prev_count": 28,
+      "trend": "+-50%",
+      "policy_level": "",
+      "intensity_level": "intensive",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "002230",
+          "name": "科大讯飞",
+          "market": "SZ"
+        },
+        {
+          "code": "688787",
+          "name": "海天瑞声",
+          "market": "SH"
+        },
+        {
+          "code": "300454",
+          "name": "深信服",
+          "market": "SZ"
+        },
+        {
+          "code": "688041",
+          "name": "海光信息",
+          "market": "SH"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261219",
+          "title": "[视频]赵乐际对印度尼西亚进行正式友好访问"
+        },
+        {
+          "date": "20261218",
+          "title": "[视频]工业经济平稳增长 高端制造支撑明显"
+        },
+        {
+          "date": "20261217",
+          "title": "[视频]国内联播快讯"
+        },
+        {
+          "date": "20261216",
+          "title": "[视频]习近平继续出席二十国集团领导人第二十一次峰会"
+        },
+        {
+          "date": "20261216",
+          "title": "[视频]习近平会见巴西总统"
         }
       ]
     },
@@ -571,28 +624,94 @@
       ]
     },
     {
-      "sector": "石油能源",
-      "score": 40,
-      "week_count": 4,
-      "prev_count": 8,
+      "sector": "房地产",
+      "score": 36,
+      "week_count": 2,
+      "prev_count": 5,
+      "trend": "+-60%",
+      "policy_level": "",
+      "intensity_level": "intensive",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "001979",
+          "name": "招商蛇口",
+          "market": "SZ"
+        },
+        {
+          "code": "600048",
+          "name": "保利发展",
+          "market": "SH"
+        },
+        {
+          "code": "000002",
+          "name": "万科A",
+          "market": "SZ"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261219",
+          "title": "[视频]住房消费政策“组合拳”持续发力"
+        }
+      ]
+    },
+    {
+      "sector": "工程机械",
+      "score": 31,
+      "week_count": 1,
+      "prev_count": 2,
       "trend": "+-50%",
+      "policy_level": "",
+      "intensity_level": "intensive",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "600031",
+          "name": "三一重工",
+          "market": "SH"
+        },
+        {
+          "code": "000157",
+          "name": "中联重科",
+          "market": "SZ"
+        },
+        {
+          "code": "000425",
+          "name": "徐工机械",
+          "market": "SZ"
+        },
+        {
+          "code": "600150",
+          "name": "中国船舶",
+          "market": "SH"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261219",
+          "title": "[视频]7400多万亩高标准农田建设任务加快推进"
+        }
+      ]
+    },
+    {
+      "sector": "煤炭",
+      "score": 30,
+      "week_count": 2,
+      "prev_count": 3,
+      "trend": "+-33%",
       "policy_level": "",
       "intensity_level": "advancing",
       "is_first": false,
       "stocks": [
         {
-          "code": "601857",
-          "name": "中国石油",
+          "code": "601088",
+          "name": "中国神华",
           "market": "SH"
         },
         {
-          "code": "600028",
-          "name": "中国石化",
-          "market": "SH"
-        },
-        {
-          "code": "600938",
-          "name": "中国海油",
+          "code": "601898",
+          "name": "中煤能源",
           "market": "SH"
         }
       ],
@@ -600,27 +719,15 @@
         {
           "date": "20261218",
           "title": "[视频]今年我国能源生产总量达52亿吨标准煤"
-        },
-        {
-          "date": "20261217",
-          "title": "[视频]国际联播快讯"
-        },
-        {
-          "date": "20261214",
-          "title": "[视频]共建“一带一路”国家能源合作成果丰硕"
-        },
-        {
-          "date": "20261214",
-          "title": "[视频]国际联播快讯"
         }
       ]
     },
     {
       "sector": "半导体",
-      "score": 32,
-      "week_count": 2,
-      "prev_count": 2,
-      "trend": "+0%",
+      "score": 22,
+      "week_count": 1,
+      "prev_count": 3,
+      "trend": "+-67%",
       "policy_level": "",
       "intensity_level": "results",
       "is_first": false,
@@ -650,38 +757,6 @@
         {
           "date": "20261216",
           "title": "[视频]习近平出席美国总统举行的晚宴"
-        },
-        {
-          "date": "20261212",
-          "title": "[视频]国内联播快讯"
-        }
-      ]
-    },
-    {
-      "sector": "煤炭",
-      "score": 30,
-      "week_count": 2,
-      "prev_count": 3,
-      "trend": "+-33%",
-      "policy_level": "",
-      "intensity_level": "advancing",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "601088",
-          "name": "中国神华",
-          "market": "SH"
-        },
-        {
-          "code": "601898",
-          "name": "中煤能源",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261218",
-          "title": "[视频]今年我国能源生产总量达52亿吨标准煤"
         }
       ]
     }
