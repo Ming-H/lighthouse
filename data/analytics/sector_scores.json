@@ -1,61 +1,161 @@
 {
-  "date": "20261221",
+  "date": "20261222",
   "scores": [
     {
-      "sector": "医药",
-      "score": 75,
-      "week_count": 17,
-      "prev_count": 10,
-      "trend": "+70%",
-      "policy_level": "国常会",
-      "intensity_level": "intensive",
+      "sector": "农业",
+      "score": 70,
+      "week_count": 29,
+      "prev_count": 13,
+      "trend": "+123%",
+      "policy_level": "中央政治局",
+      "intensity_level": "results",
       "is_first": false,
       "stocks": [
         {
-          "code": "600276",
-          "name": "恒瑞医药",
+          "code": "600598",
+          "name": "北大荒",
           "market": "SH"
         },
         {
-          "code": "000538",
-          "name": "云南白药",
+          "code": "000998",
+          "name": "隆平高科",
           "market": "SZ"
         },
         {
-          "code": "300760",
-          "name": "迈瑞医疗",
+          "code": "300498",
+          "name": "温氏股份",
           "market": "SZ"
         }
       ],
       "trigger_articles": [
         {
+          "date": "20261222",
+          "title": "[视频]各地冬季农业生产有序推进"
+        },
+        {
           "date": "20261221",
-          "title": "[视频]赵乐际主持召开十四届全国人大常委会第七十七次委员长会议 决定十四届全国人大常委会第二十六次会议12月28日至31日在京举行"
+          "title": "[视频]我国加快推进灌区现代化建设与改造"
+        },
+        {
+          "date": "20261221",
+          "title": "[视频]应对雨雪冰冻天气 各地多举措保“菜篮子”供给"
+        },
+        {
+          "date": "20261221",
+          "title": "[视频]国内联播快讯"
+        },
+        {
+          "date": "20261220",
+          "title": "[视频]国内联播快讯"
+        }
+      ]
+    },
+    {
+      "sector": "半导体",
+      "score": 67,
+      "week_count": 4,
+      "prev_count": 1,
+      "trend": "+300%",
+      "policy_level": "国家发改委",
+      "intensity_level": "results",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "688981",
+          "name": "中芯国际",
+          "market": "SH"
+        },
+        {
+          "code": "002049",
+          "name": "紫光国微",
+          "market": "SZ"
+        },
+        {
+          "code": "603501",
+          "name": "韦尔股份",
+          "market": "SH"
+        },
+        {
+          "code": "688012",
+          "name": "中微公司",
+          "market": "SH"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261222",
+          "title": "[视频]多项政策举措鼓励民营企业参与国家重大项目建设"
+        },
+        {
+          "date": "20261222",
+          "title": "[视频]国内联播快讯"
         },
         {
           "date": "20261220",
           "title": "[视频]【新思想引领新征程】高标准建设海南自由贸易港 加快推进高水平开放"
         },
         {
+          "date": "20261216",
+          "title": "[视频]习近平出席美国总统举行的晚宴"
+        }
+      ]
+    },
+    {
+      "sector": "机器人",
+      "score": 67,
+      "week_count": 5,
+      "prev_count": 2,
+      "trend": "+150%",
+      "policy_level": "国家发改委",
+      "intensity_level": "results",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "601689",
+          "name": "拓普集团",
+          "market": "SH"
+        },
+        {
+          "code": "688017",
+          "name": "绿的谐波",
+          "market": "SH"
+        },
+        {
+          "code": "002747",
+          "name": "埃斯顿",
+          "market": "SZ"
+        },
+        {
+          "code": "300124",
+          "name": "汇川技术",
+          "market": "SZ"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261222",
+          "title": "[视频]多项政策举措鼓励民营企业参与国家重大项目建设"
+        },
+        {
           "date": "20261220",
-          "title": "[视频]让人民群众切实感受到公平正义就在身边"
+          "title": "[视频]国内联播快讯"
         },
         {
-          "date": "20261219",
-          "title": "[视频]李强主持召开国务院常务会议"
+          "date": "20261217",
+          "title": "[视频]用电负荷首创冬季新高 各地电力供应平稳有序"
         },
         {
-          "date": "20261219",
+          "date": "20261217",
           "title": "[视频]国内联播快讯"
         }
       ]
     },
     {
       "sector": "军工",
-      "score": 71,
+      "score": 66,
       "week_count": 18,
-      "prev_count": 6,
-      "trend": "+200%",
+      "prev_count": 8,
+      "trend": "+125%",
       "policy_level": "央行",
       "intensity_level": "results",
       "is_first": false,
@@ -83,6 +183,14 @@
       ],
       "trigger_articles": [
         {
+          "date": "20261222",
+          "title": "[视频]退役军人事务部 中央军委政治工作部 全国双拥办联合下发通知要求做好新年春节期间拥军优属 拥政爱民工作"
+        },
+        {
+          "date": "20261222",
+          "title": "[视频]伊朗称对科威特境内美军基地发动导弹打击"
+        },
+        {
           "date": "20261221",
           "title": "[视频]海军辽宁舰编队完成远海实战化训练"
         },
@@ -93,72 +201,64 @@
         {
           "date": "20261221",
           "title": "[视频]国际联播快讯"
-        },
-        {
-          "date": "20261220",
-          "title": "[视频]日本民众集会反对政府借新版“安保三文件”扩军备武"
-        },
-        {
-          "date": "20261219",
-          "title": "[视频]日本民众集会反对政府修订“安保三文件”"
         }
       ]
     },
     {
-      "sector": "农业",
-      "score": 70,
-      "week_count": 29,
-      "prev_count": 12,
-      "trend": "+142%",
-      "policy_level": "中央政治局",
-      "intensity_level": "results",
+      "sector": "医药",
+      "score": 65,
+      "week_count": 14,
+      "prev_count": 15,
+      "trend": "+-7%",
+      "policy_level": "国常会",
+      "intensity_level": "intensive",
       "is_first": false,
       "stocks": [
         {
-          "code": "600598",
-          "name": "北大荒",
+          "code": "600276",
+          "name": "恒瑞医药",
           "market": "SH"
         },
         {
-          "code": "000998",
-          "name": "隆平高科",
+          "code": "000538",
+          "name": "云南白药",
           "market": "SZ"
         },
         {
-          "code": "300498",
-          "name": "温氏股份",
+          "code": "300760",
+          "name": "迈瑞医疗",
           "market": "SZ"
         }
       ],
       "trigger_articles": [
         {
-          "date": "20261221",
-          "title": "[视频]我国加快推进灌区现代化建设与改造"
+          "date": "20261222",
+          "title": "[视频]中共中央政治局常务委员会召开会议 研究部署甘肃会宁抗震救灾工作 中共中央总书记习近平主持会议"
         },
         {
           "date": "20261221",
-          "title": "[视频]应对雨雪冰冻天气 各地多举措保“菜篮子”供给"
-        },
-        {
-          "date": "20261221",
-          "title": "[视频]国内联播快讯"
+          "title": "[视频]赵乐际主持召开十四届全国人大常委会第七十七次委员长会议 决定十四届全国人大常委会第二十六次会议12月28日至31日在京举行"
         },
         {
           "date": "20261220",
-          "title": "[视频]国内联播快讯"
+          "title": "[视频]【新思想引领新征程】高标准建设海南自由贸易港 加快推进高水平开放"
+        },
+        {
+          "date": "20261220",
+          "title": "[视频]让人民群众切实感受到公平正义就在身边"
         },
         {
           "date": "20261219",
-          "title": "[视频]不断推动农业农村现代化迈出坚实步伐——习近平总书记对做好“三农”工作作出的重要指示引发热烈反响"
+          "title": "[视频]李强主持召开国务院常务会议"
         }
       ]
     },
     {
       "sector": "银行金融",
-      "score": 70,
-      "week_count": 13,
-      "prev_count": 7,
-      "trend": "+86%",
+      "score": 65,
+      "week_count": 10,
+      "prev_count": 10,
+      "trend": "+0%",
       "policy_level": "央行",
       "intensity_level": "intensive",
       "is_first": false,
@@ -206,8 +306,8 @@
       "sector": "AI人工智能",
       "score": 63,
       "week_count": 11,
-      "prev_count": 25,
-      "trend": "+-56%",
+      "prev_count": 23,
+      "trend": "+-52%",
       "policy_level": "国务院",
       "intensity_level": "intensive",
       "is_first": false,
@@ -235,6 +335,14 @@
       ],
       "trigger_articles": [
         {
+          "date": "20261222",
+          "title": "[视频]多项政策举措鼓励民营企业参与国家重大项目建设"
+        },
+        {
+          "date": "20261222",
+          "title": "[视频]国内联播快讯"
+        },
+        {
           "date": "20261221",
           "title": "[视频]赵乐际主持召开十四届全国人大常委会第七十七次委员长会议 决定十四届全国人大常委会第二十六次会议12月28日至31日在京举行"
         },
@@ -245,6 +353,52 @@
         {
           "date": "20261219",
           "title": "[视频]赵乐际对印度尼西亚进行正式友好访问"
+        }
+      ]
+    },
+    {
+      "sector": "新能源",
+      "score": 61,
+      "week_count": 9,
+      "prev_count": 14,
+      "trend": "+-36%",
+      "policy_level": "国家发改委",
+      "intensity_level": "intensive",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "601012",
+          "name": "隆基绿能",
+          "market": "SH"
+        },
+        {
+          "code": "300274",
+          "name": "阳光电源",
+          "market": "SZ"
+        },
+        {
+          "code": "600905",
+          "name": "三峡能源",
+          "market": "SH"
+        },
+        {
+          "code": "002459",
+          "name": "晶澳科技",
+          "market": "SZ"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261222",
+          "title": "[视频]多项政策举措鼓励民营企业参与国家重大项目建设"
+        },
+        {
+          "date": "20261222",
+          "title": "[视频]国内联播快讯"
+        },
+        {
+          "date": "20261218",
+          "title": "[视频]今年我国能源生产总量达52亿吨标准煤"
         },
         {
           "date": "20261218",
@@ -252,16 +406,16 @@
         },
         {
           "date": "20261217",
-          "title": "[视频]国内联播快讯"
+          "title": "[视频]用电负荷首创冬季新高 各地电力供应平稳有序"
         }
       ]
     },
     {
       "sector": "石油能源",
       "score": 61,
-      "week_count": 9,
+      "week_count": 10,
       "prev_count": 6,
-      "trend": "+50%",
+      "trend": "+67%",
       "policy_level": "财政部",
       "intensity_level": "results",
       "is_first": false,
@@ -284,6 +438,10 @@
       ],
       "trigger_articles": [
         {
+          "date": "20261222",
+          "title": "[视频]多项政策举措鼓励民营企业参与国家重大项目建设"
+        },
+        {
           "date": "20261221",
           "title": "[视频]国际联播快讯"
         },
@@ -298,19 +456,15 @@
         {
           "date": "20261219",
           "title": "[视频]国内联播快讯"
-        },
-        {
-          "date": "20261219",
-          "title": "[视频]国际联播快讯"
         }
       ]
     },
     {
       "sector": "基建投资",
       "score": 60,
-      "week_count": 15,
+      "week_count": 17,
       "prev_count": 26,
-      "trend": "+-42%",
+      "trend": "+-35%",
       "policy_level": "央行",
       "intensity_level": "intensive",
       "is_first": false,
@@ -338,6 +492,14 @@
       ],
       "trigger_articles": [
         {
+          "date": "20261222",
+          "title": "[视频]今年以来我国交通固定资产投资保持高位"
+        },
+        {
+          "date": "20261222",
+          "title": "[视频]国内联播快讯"
+        },
+        {
           "date": "20261221",
           "title": "[视频]赵乐际主持召开十四届全国人大常委会第七十七次委员长会议 决定十四届全国人大常委会第二十六次会议12月28日至31日在京举行"
         },
@@ -348,14 +510,6 @@
         {
           "date": "20261221",
           "title": "[视频]乌称袭击克里米亚大桥 俄拘捕涉克里米亚破坏活动人员"
-        },
-        {
-          "date": "20261221",
-          "title": "[视频]国际联播快讯"
-        },
-        {
-          "date": "20261220",
-          "title": "[视频]【新思想引领新征程】高标准建设海南自由贸易港 加快推进高水平开放"
         }
       ]
     },
@@ -397,12 +551,56 @@
       ]
     },
     {
+      "sector": "外贸",
+      "score": 51,
+      "week_count": 11,
+      "prev_count": 35,
+      "trend": "+-69%",
+      "policy_level": "央行",
+      "intensity_level": "results",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "601872",
+          "name": "招商港口",
+          "market": "SH"
+        },
+        {
+          "code": "600018",
+          "name": "上港集团",
+          "market": "SH"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261222",
+          "title": "[视频]王沪宁对越南进行正式友好访问"
+        },
+        {
+          "date": "20261222",
+          "title": "[视频]国内联播快讯"
+        },
+        {
+          "date": "20261220",
+          "title": "[视频]【新思想引领新征程】高标准建设海南自由贸易港 加快推进高水平开放"
+        },
+        {
+          "date": "20261219",
+          "title": "[视频]赵乐际对印度尼西亚进行正式友好访问"
+        },
+        {
+          "date": "20261218",
+          "title": "[视频]工业经济平稳增长 高端制造支撑明显"
+        }
+      ]
+    },
+    {
       "sector": "消费",
-      "score": 54,
-      "week_count": 8,
-      "prev_count": 21,
-      "trend": "+-62%",
-      "policy_level": "国务院",
+      "score": 51,
+      "week_count": 7,
+      "prev_count": 23,
+      "trend": "+-70%",
+      "policy_level": "财政部",
       "intensity_level": "results",
       "is_first": false,
       "stocks": [
@@ -424,6 +622,10 @@
       ],
       "trigger_articles": [
         {
+          "date": "20261222",
+          "title": "[视频]国内联播快讯"
+        },
+        {
           "date": "20261221",
           "title": "[视频]国内联播快讯"
         },
@@ -438,64 +640,6 @@
         {
           "date": "20261219",
           "title": "[视频]住房消费政策“组合拳”持续发力"
-        },
-        {
-          "date": "20261217",
-          "title": "[视频]国内联播快讯"
-        }
-      ]
-    },
-    {
-      "sector": "新能源",
-      "score": 51,
-      "week_count": 8,
-      "prev_count": 15,
-      "trend": "+-47%",
-      "policy_level": "",
-      "intensity_level": "intensive",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "601012",
-          "name": "隆基绿能",
-          "market": "SH"
-        },
-        {
-          "code": "300274",
-          "name": "阳光电源",
-          "market": "SZ"
-        },
-        {
-          "code": "600905",
-          "name": "三峡能源",
-          "market": "SH"
-        },
-        {
-          "code": "002459",
-          "name": "晶澳科技",
-          "market": "SZ"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261218",
-          "title": "[视频]今年我国能源生产总量达52亿吨标准煤"
-        },
-        {
-          "date": "20261218",
-          "title": "[视频]工业经济平稳增长 高端制造支撑明显"
-        },
-        {
-          "date": "20261217",
-          "title": "[视频]用电负荷首创冬季新高 各地电力供应平稳有序"
-        },
-        {
-          "date": "20261216",
-          "title": "[视频]习近平继续出席二十国集团领导人第二十一次峰会"
-        },
-        {
-          "date": "20261216",
-          "title": "[视频]《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》"
         }
       ]
     },
@@ -542,91 +686,34 @@
       ]
     },
     {
-      "sector": "外贸",
-      "score": 51,
-      "week_count": 12,
-      "prev_count": 46,
-      "trend": "+-74%",
-      "policy_level": "央行",
-      "intensity_level": "results",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "601872",
-          "name": "招商港口",
-          "market": "SH"
-        },
-        {
-          "code": "600018",
-          "name": "上港集团",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261220",
-          "title": "[视频]【新思想引领新征程】高标准建设海南自由贸易港 加快推进高水平开放"
-        },
-        {
-          "date": "20261219",
-          "title": "[视频]赵乐际对印度尼西亚进行正式友好访问"
-        },
-        {
-          "date": "20261218",
-          "title": "[视频]工业经济平稳增长 高端制造支撑明显"
-        },
-        {
-          "date": "20261218",
-          "title": "[视频]国际联播快讯"
-        },
-        {
-          "date": "20261217",
-          "title": "[视频]国际联播快讯"
-        }
-      ]
-    },
-    {
-      "sector": "机器人",
-      "score": 42,
-      "week_count": 4,
-      "prev_count": 4,
+      "sector": "新能源汽车",
+      "score": 46,
+      "week_count": 1,
+      "prev_count": 1,
       "trend": "+0%",
-      "policy_level": "",
-      "intensity_level": "results",
+      "policy_level": "国家发改委",
+      "intensity_level": "intensive",
       "is_first": false,
       "stocks": [
         {
-          "code": "601689",
-          "name": "拓普集团",
-          "market": "SH"
-        },
-        {
-          "code": "688017",
-          "name": "绿的谐波",
-          "market": "SH"
-        },
-        {
-          "code": "002747",
-          "name": "埃斯顿",
+          "code": "300750",
+          "name": "宁德时代",
           "market": "SZ"
         },
         {
-          "code": "300124",
-          "name": "汇川技术",
+          "code": "002594",
+          "name": "比亚迪",
           "market": "SZ"
+        },
+        {
+          "code": "688561",
+          "name": "奇安信",
+          "market": "SH"
         }
       ],
       "trigger_articles": [
         {
-          "date": "20261220",
-          "title": "[视频]国内联播快讯"
-        },
-        {
-          "date": "20261217",
-          "title": "[视频]用电负荷首创冬季新高 各地电力供应平稳有序"
-        },
-        {
-          "date": "20261217",
+          "date": "20261222",
           "title": "[视频]国内联播快讯"
         }
       ]
@@ -656,48 +743,6 @@
         {
           "date": "20261218",
           "title": "[视频]今年我国能源生产总量达52亿吨标准煤"
-        }
-      ]
-    },
-    {
-      "sector": "半导体",
-      "score": 32,
-      "week_count": 2,
-      "prev_count": 2,
-      "trend": "+0%",
-      "policy_level": "",
-      "intensity_level": "results",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "688981",
-          "name": "中芯国际",
-          "market": "SH"
-        },
-        {
-          "code": "002049",
-          "name": "紫光国微",
-          "market": "SZ"
-        },
-        {
-          "code": "603501",
-          "name": "韦尔股份",
-          "market": "SH"
-        },
-        {
-          "code": "688012",
-          "name": "中微公司",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261220",
-          "title": "[视频]【新思想引领新征程】高标准建设海南自由贸易港 加快推进高水平开放"
-        },
-        {
-          "date": "20261216",
-          "title": "[视频]习近平出席美国总统举行的晚宴"
         }
       ]
     },
