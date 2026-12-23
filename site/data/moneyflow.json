@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-22",
-  "trade_date": "2026年12月22日",
+  "date": "2026-12-23",
+  "trade_date": "2026年12月23日",
   "inflow_top3": [
     {
       "name": "银行",
-      "amount": 52.1
+      "amount": 38.6
     },
     {
-      "name": "食品饮料",
-      "amount": 13.3
+      "name": "家用电器",
+      "amount": 12.6
     },
     {
-      "name": "有色金属",
-      "amount": 12.7
+      "name": "基础化工",
+      "amount": 7.8
     }
   ],
   "outflow_top3": [
     {
-      "name": "半导体",
-      "amount": -161.7
-    },
-    {
       "name": "通信",
-      "amount": -143.8
+      "amount": -98.0
     },
     {
       "name": "电子元件",
-      "amount": -120.7
+      "amount": -59.2
+    },
+    {
+      "name": "半导体",
+      "amount": -42.2
     }
   ],
   "industry_top1": "银行",
