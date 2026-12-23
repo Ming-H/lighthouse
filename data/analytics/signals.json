@@ -1,12 +1,6 @@
 {
-  "date": "20261222",
+  "date": "20261223",
   "alerts": [
-    {
-      "type": "持续升温",
-      "level": "green",
-      "sector": "医药",
-      "detail": "连续5天出现"
-    },
     {
       "type": "持续升温",
       "level": "green",
@@ -16,26 +10,14 @@
     {
       "type": "突发升温",
       "level": "red",
-      "sector": "半导体",
-      "detail": "上周1次→本周4次 (×4.0)"
+      "sector": "机器人",
+      "detail": "上周1次→本周6次 (×6.0)"
     },
     {
       "type": "持续升温",
       "level": "green",
-      "sector": "AI人工智能",
-      "detail": "连续7天出现"
-    },
-    {
-      "type": "持续升温",
-      "level": "green",
-      "sector": "石油能源",
-      "detail": "连续6天出现"
-    },
-    {
-      "type": "持续升温",
-      "level": "green",
-      "sector": "农业",
-      "detail": "连续7天出现"
+      "sector": "消费",
+      "detail": "连续5天出现"
     },
     {
       "type": "持续升温",
@@ -44,19 +26,163 @@
       "detail": "连续7天出现"
     },
     {
-      "type": "持续升温",
-      "level": "green",
-      "sector": "消费",
-      "detail": "连续4天出现"
+      "type": "突发升温",
+      "level": "red",
+      "sector": "石油能源",
+      "detail": "上周3次→本周10次 (×3.3)"
     }
   ],
   "sector_scores": [
     {
+      "sector": "房地产",
+      "score": 74,
+      "week_count": 5,
+      "prev_count": 3,
+      "trend": "+67%",
+      "policy_level": "中央政治局",
+      "intensity_level": "intensive",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "001979",
+          "name": "招商蛇口",
+          "market": "SZ"
+        },
+        {
+          "code": "600048",
+          "name": "保利发展",
+          "market": "SH"
+        },
+        {
+          "code": "000002",
+          "name": "万科A",
+          "market": "SZ"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261223",
+          "title": "[视频]【新思想引领新征程】城市更新 让生活更美好"
+        },
+        {
+          "date": "20261221",
+          "title": "[视频]十四届全国人大财政经济委员会原副主任委员易炼红严重违纪违法被开除党籍和公职"
+        },
+        {
+          "date": "20261219",
+          "title": "[视频]住房消费政策“组合拳”持续发力"
+        }
+      ]
+    },
+    {
+      "sector": "机器人",
+      "score": 72,
+      "week_count": 6,
+      "prev_count": 1,
+      "trend": "+500%",
+      "policy_level": "国家发改委",
+      "intensity_level": "results",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "601689",
+          "name": "拓普集团",
+          "market": "SH"
+        },
+        {
+          "code": "688017",
+          "name": "绿的谐波",
+          "market": "SH"
+        },
+        {
+          "code": "002747",
+          "name": "埃斯顿",
+          "market": "SZ"
+        },
+        {
+          "code": "300124",
+          "name": "汇川技术",
+          "market": "SZ"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261223",
+          "title": "[视频]今年以来消费品以旧换新政策惠及超3亿人次"
+        },
+        {
+          "date": "20261222",
+          "title": "[视频]多项政策举措鼓励民营企业参与国家重大项目建设"
+        },
+        {
+          "date": "20261220",
+          "title": "[视频]国内联播快讯"
+        },
+        {
+          "date": "20261217",
+          "title": "[视频]用电负荷首创冬季新高 各地电力供应平稳有序"
+        },
+        {
+          "date": "20261217",
+          "title": "[视频]国内联播快讯"
+        }
+      ]
+    },
+    {
+      "sector": "石油能源",
+      "score": 71,
+      "week_count": 10,
+      "prev_count": 3,
+      "trend": "+233%",
+      "policy_level": "财政部",
+      "intensity_level": "results",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "601857",
+          "name": "中国石油",
+          "market": "SH"
+        },
+        {
+          "code": "600028",
+          "name": "中国石化",
+          "market": "SH"
+        },
+        {
+          "code": "600938",
+          "name": "中国海油",
+          "market": "SH"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261222",
+          "title": "[视频]多项政策举措鼓励民营企业参与国家重大项目建设"
+        },
+        {
+          "date": "20261221",
+          "title": "[视频]国际联播快讯"
+        },
+        {
+          "date": "20261220",
+          "title": "[视频]国内联播快讯"
+        },
+        {
+          "date": "20261220",
+          "title": "[视频]国际联播快讯"
+        },
+        {
+          "date": "20261219",
+          "title": "[视频]国内联播快讯"
+        }
+      ]
+    },
+    {
       "sector": "农业",
-      "score": 70,
-      "week_count": 29,
-      "prev_count": 13,
-      "trend": "+123%",
+      "score": 65,
+      "week_count": 26,
+      "prev_count": 14,
+      "trend": "+86%",
       "policy_level": "中央政治局",
       "intensity_level": "results",
       "is_first": false,
@@ -101,165 +227,11 @@
       ]
     },
     {
-      "sector": "半导体",
-      "score": 67,
-      "week_count": 4,
-      "prev_count": 1,
-      "trend": "+300%",
-      "policy_level": "国家发改委",
-      "intensity_level": "results",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "688981",
-          "name": "中芯国际",
-          "market": "SH"
-        },
-        {
-          "code": "002049",
-          "name": "紫光国微",
-          "market": "SZ"
-        },
-        {
-          "code": "603501",
-          "name": "韦尔股份",
-          "market": "SH"
-        },
-        {
-          "code": "688012",
-          "name": "中微公司",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261222",
-          "title": "[视频]多项政策举措鼓励民营企业参与国家重大项目建设"
-        },
-        {
-          "date": "20261222",
-          "title": "[视频]国内联播快讯"
-        },
-        {
-          "date": "20261220",
-          "title": "[视频]【新思想引领新征程】高标准建设海南自由贸易港 加快推进高水平开放"
-        },
-        {
-          "date": "20261216",
-          "title": "[视频]习近平出席美国总统举行的晚宴"
-        }
-      ]
-    },
-    {
-      "sector": "机器人",
-      "score": 67,
-      "week_count": 5,
-      "prev_count": 2,
-      "trend": "+150%",
-      "policy_level": "国家发改委",
-      "intensity_level": "results",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "601689",
-          "name": "拓普集团",
-          "market": "SH"
-        },
-        {
-          "code": "688017",
-          "name": "绿的谐波",
-          "market": "SH"
-        },
-        {
-          "code": "002747",
-          "name": "埃斯顿",
-          "market": "SZ"
-        },
-        {
-          "code": "300124",
-          "name": "汇川技术",
-          "market": "SZ"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261222",
-          "title": "[视频]多项政策举措鼓励民营企业参与国家重大项目建设"
-        },
-        {
-          "date": "20261220",
-          "title": "[视频]国内联播快讯"
-        },
-        {
-          "date": "20261217",
-          "title": "[视频]用电负荷首创冬季新高 各地电力供应平稳有序"
-        },
-        {
-          "date": "20261217",
-          "title": "[视频]国内联播快讯"
-        }
-      ]
-    },
-    {
-      "sector": "军工",
-      "score": 66,
-      "week_count": 18,
-      "prev_count": 8,
-      "trend": "+125%",
-      "policy_level": "央行",
-      "intensity_level": "results",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "600893",
-          "name": "航发动力",
-          "market": "SH"
-        },
-        {
-          "code": "600760",
-          "name": "中航沈飞",
-          "market": "SH"
-        },
-        {
-          "code": "002179",
-          "name": "中航光电",
-          "market": "SZ"
-        },
-        {
-          "code": "600862",
-          "name": "中航高科",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261222",
-          "title": "[视频]退役军人事务部 中央军委政治工作部 全国双拥办联合下发通知要求做好新年春节期间拥军优属 拥政爱民工作"
-        },
-        {
-          "date": "20261222",
-          "title": "[视频]伊朗称对科威特境内美军基地发动导弹打击"
-        },
-        {
-          "date": "20261221",
-          "title": "[视频]海军辽宁舰编队完成远海实战化训练"
-        },
-        {
-          "date": "20261221",
-          "title": "[视频]乌称袭击克里米亚大桥 俄拘捕涉克里米亚破坏活动人员"
-        },
-        {
-          "date": "20261221",
-          "title": "[视频]国际联播快讯"
-        }
-      ]
-    },
-    {
       "sector": "医药",
       "score": 65,
-      "week_count": 14,
+      "week_count": 12,
       "prev_count": 15,
-      "trend": "+-7%",
+      "trend": "+-20%",
       "policy_level": "国常会",
       "intensity_level": "intensive",
       "is_first": false,
@@ -307,8 +279,8 @@
       "sector": "银行金融",
       "score": 65,
       "week_count": 10,
-      "prev_count": 10,
-      "trend": "+0%",
+      "prev_count": 8,
+      "trend": "+25%",
       "policy_level": "央行",
       "intensity_level": "intensive",
       "is_first": false,
@@ -355,9 +327,9 @@
     {
       "sector": "AI人工智能",
       "score": 63,
-      "week_count": 11,
-      "prev_count": 23,
-      "trend": "+-52%",
+      "week_count": 8,
+      "prev_count": 21,
+      "trend": "+-62%",
       "policy_level": "国务院",
       "intensity_level": "intensive",
       "is_first": false,
@@ -407,11 +379,111 @@
       ]
     },
     {
+      "sector": "半导体",
+      "score": 61,
+      "week_count": 3,
+      "prev_count": 2,
+      "trend": "+50%",
+      "policy_level": "国家发改委",
+      "intensity_level": "intensive",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "688981",
+          "name": "中芯国际",
+          "market": "SH"
+        },
+        {
+          "code": "002049",
+          "name": "紫光国微",
+          "market": "SZ"
+        },
+        {
+          "code": "603501",
+          "name": "韦尔股份",
+          "market": "SH"
+        },
+        {
+          "code": "688012",
+          "name": "中微公司",
+          "market": "SH"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261222",
+          "title": "[视频]多项政策举措鼓励民营企业参与国家重大项目建设"
+        },
+        {
+          "date": "20261222",
+          "title": "[视频]国内联播快讯"
+        },
+        {
+          "date": "20261220",
+          "title": "[视频]【新思想引领新征程】高标准建设海南自由贸易港 加快推进高水平开放"
+        }
+      ]
+    },
+    {
+      "sector": "军工",
+      "score": 61,
+      "week_count": 17,
+      "prev_count": 9,
+      "trend": "+89%",
+      "policy_level": "央行",
+      "intensity_level": "results",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "600893",
+          "name": "航发动力",
+          "market": "SH"
+        },
+        {
+          "code": "600760",
+          "name": "中航沈飞",
+          "market": "SH"
+        },
+        {
+          "code": "002179",
+          "name": "中航光电",
+          "market": "SZ"
+        },
+        {
+          "code": "600862",
+          "name": "中航高科",
+          "market": "SH"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261223",
+          "title": "[视频]国际联播快讯"
+        },
+        {
+          "date": "20261222",
+          "title": "[视频]退役军人事务部 中央军委政治工作部 全国双拥办联合下发通知要求做好新年春节期间拥军优属 拥政爱民工作"
+        },
+        {
+          "date": "20261222",
+          "title": "[视频]伊朗称对科威特境内美军基地发动导弹打击"
+        },
+        {
+          "date": "20261221",
+          "title": "[视频]海军辽宁舰编队完成远海实战化训练"
+        },
+        {
+          "date": "20261221",
+          "title": "[视频]乌称袭击克里米亚大桥 俄拘捕涉克里米亚破坏活动人员"
+        }
+      ]
+    },
+    {
       "sector": "新能源",
       "score": 61,
-      "week_count": 9,
-      "prev_count": 14,
-      "trend": "+-36%",
+      "week_count": 8,
+      "prev_count": 13,
+      "trend": "+-38%",
       "policy_level": "国家发改委",
       "intensity_level": "intensive",
       "is_first": false,
@@ -439,6 +511,10 @@
       ],
       "trigger_articles": [
         {
+          "date": "20261223",
+          "title": "[视频]今年以来消费品以旧换新政策惠及超3亿人次"
+        },
+        {
           "date": "20261222",
           "title": "[视频]多项政策举措鼓励民营企业参与国家重大项目建设"
         },
@@ -453,68 +529,15 @@
         {
           "date": "20261218",
           "title": "[视频]工业经济平稳增长 高端制造支撑明显"
-        },
-        {
-          "date": "20261217",
-          "title": "[视频]用电负荷首创冬季新高 各地电力供应平稳有序"
-        }
-      ]
-    },
-    {
-      "sector": "石油能源",
-      "score": 61,
-      "week_count": 10,
-      "prev_count": 6,
-      "trend": "+67%",
-      "policy_level": "财政部",
-      "intensity_level": "results",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "601857",
-          "name": "中国石油",
-          "market": "SH"
-        },
-        {
-          "code": "600028",
-          "name": "中国石化",
-          "market": "SH"
-        },
-        {
-          "code": "600938",
-          "name": "中国海油",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261222",
-          "title": "[视频]多项政策举措鼓励民营企业参与国家重大项目建设"
-        },
-        {
-          "date": "20261221",
-          "title": "[视频]国际联播快讯"
-        },
-        {
-          "date": "20261220",
-          "title": "[视频]国内联播快讯"
-        },
-        {
-          "date": "20261220",
-          "title": "[视频]国际联播快讯"
-        },
-        {
-          "date": "20261219",
-          "title": "[视频]国内联播快讯"
         }
       ]
     },
     {
       "sector": "基建投资",
       "score": 60,
-      "week_count": 17,
-      "prev_count": 26,
-      "trend": "+-35%",
+      "week_count": 21,
+      "prev_count": 25,
+      "trend": "+-16%",
       "policy_level": "央行",
       "intensity_level": "intensive",
       "is_first": false,
@@ -542,114 +565,33 @@
       ],
       "trigger_articles": [
         {
+          "date": "20261223",
+          "title": "[视频]王沪宁对柬埔寨进行正式友好访问"
+        },
+        {
+          "date": "20261223",
+          "title": "[视频]国内联播快讯"
+        },
+        {
+          "date": "20261223",
+          "title": "[视频]国际联播快讯"
+        },
+        {
           "date": "20261222",
           "title": "[视频]今年以来我国交通固定资产投资保持高位"
         },
         {
           "date": "20261222",
           "title": "[视频]国内联播快讯"
-        },
-        {
-          "date": "20261221",
-          "title": "[视频]赵乐际主持召开十四届全国人大常委会第七十七次委员长会议 决定十四届全国人大常委会第二十六次会议12月28日至31日在京举行"
-        },
-        {
-          "date": "20261221",
-          "title": "[视频]一批新装备投入中国第43次南极考察任务"
-        },
-        {
-          "date": "20261221",
-          "title": "[视频]乌称袭击克里米亚大桥 俄拘捕涉克里米亚破坏活动人员"
-        }
-      ]
-    },
-    {
-      "sector": "房地产",
-      "score": 59,
-      "week_count": 3,
-      "prev_count": 3,
-      "trend": "+0%",
-      "policy_level": "中央政治局",
-      "intensity_level": "intensive",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "001979",
-          "name": "招商蛇口",
-          "market": "SZ"
-        },
-        {
-          "code": "600048",
-          "name": "保利发展",
-          "market": "SH"
-        },
-        {
-          "code": "000002",
-          "name": "万科A",
-          "market": "SZ"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261221",
-          "title": "[视频]十四届全国人大财政经济委员会原副主任委员易炼红严重违纪违法被开除党籍和公职"
-        },
-        {
-          "date": "20261219",
-          "title": "[视频]住房消费政策“组合拳”持续发力"
-        }
-      ]
-    },
-    {
-      "sector": "外贸",
-      "score": 51,
-      "week_count": 11,
-      "prev_count": 35,
-      "trend": "+-69%",
-      "policy_level": "央行",
-      "intensity_level": "results",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "601872",
-          "name": "招商港口",
-          "market": "SH"
-        },
-        {
-          "code": "600018",
-          "name": "上港集团",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261222",
-          "title": "[视频]王沪宁对越南进行正式友好访问"
-        },
-        {
-          "date": "20261222",
-          "title": "[视频]国内联播快讯"
-        },
-        {
-          "date": "20261220",
-          "title": "[视频]【新思想引领新征程】高标准建设海南自由贸易港 加快推进高水平开放"
-        },
-        {
-          "date": "20261219",
-          "title": "[视频]赵乐际对印度尼西亚进行正式友好访问"
-        },
-        {
-          "date": "20261218",
-          "title": "[视频]工业经济平稳增长 高端制造支撑明显"
         }
       ]
     },
     {
       "sector": "消费",
       "score": 51,
-      "week_count": 7,
-      "prev_count": 23,
-      "trend": "+-70%",
+      "week_count": 10,
+      "prev_count": 21,
+      "trend": "+-52%",
       "policy_level": "财政部",
       "intensity_level": "results",
       "is_first": false,
@@ -672,6 +614,14 @@
       ],
       "trigger_articles": [
         {
+          "date": "20261223",
+          "title": "[视频]今年以来消费品以旧换新政策惠及超3亿人次"
+        },
+        {
+          "date": "20261223",
+          "title": "[视频]国际联播快讯"
+        },
+        {
           "date": "20261222",
           "title": "[视频]国内联播快讯"
         },
@@ -682,14 +632,50 @@
         {
           "date": "20261220",
           "title": "[视频]【一线调研】26把锁的“破”与“立”"
+        }
+      ]
+    },
+    {
+      "sector": "外贸",
+      "score": 51,
+      "week_count": 10,
+      "prev_count": 28,
+      "trend": "+-64%",
+      "policy_level": "央行",
+      "intensity_level": "results",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "601872",
+          "name": "招商港口",
+          "market": "SH"
         },
         {
-          "date": "20261220",
+          "code": "600018",
+          "name": "上港集团",
+          "market": "SH"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261223",
+          "title": "[视频]王沪宁对柬埔寨进行正式友好访问"
+        },
+        {
+          "date": "20261222",
+          "title": "[视频]王沪宁对越南进行正式友好访问"
+        },
+        {
+          "date": "20261222",
           "title": "[视频]国内联播快讯"
         },
         {
+          "date": "20261220",
+          "title": "[视频]【新思想引领新征程】高标准建设海南自由贸易港 加快推进高水平开放"
+        },
+        {
           "date": "20261219",
-          "title": "[视频]住房消费政策“组合拳”持续发力"
+          "title": "[视频]赵乐际对印度尼西亚进行正式友好访问"
         }
       ]
     },
@@ -770,10 +756,10 @@
     },
     {
       "sector": "煤炭",
-      "score": 35,
+      "score": 45,
       "week_count": 2,
-      "prev_count": 2,
-      "trend": "+0%",
+      "prev_count": 1,
+      "trend": "+100%",
       "policy_level": "",
       "intensity_level": "advancing",
       "is_first": false,
@@ -793,6 +779,44 @@
         {
           "date": "20261218",
           "title": "[视频]今年我国能源生产总量达52亿吨标准煤"
+        }
+      ]
+    },
+    {
+      "sector": "地下管网",
+      "score": 36,
+      "week_count": 1,
+      "prev_count": 1,
+      "trend": "+0%",
+      "policy_level": "",
+      "intensity_level": "intensive",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "603958",
+          "name": "哈空调",
+          "market": "SH"
+        },
+        {
+          "code": "300055",
+          "name": "万邦达",
+          "market": "SZ"
+        },
+        {
+          "code": "002671",
+          "name": "龙泉股份",
+          "market": "SZ"
+        },
+        {
+          "code": "300334",
+          "name": "津膜科技",
+          "market": "SZ"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261223",
+          "title": "[视频]【新思想引领新征程】城市更新 让生活更美好"
         }
       ]
     },
@@ -831,16 +855,11 @@
     }
   ],
   "lifecycles": {
-    "农业": {
-      "keyword": "农业",
+    "房地产": {
+      "keyword": "房地产",
       "stage": "密集政策期",
       "stage_code": 3,
       "timeline": [
-        {
-          "date": "20260924",
-          "hit": true,
-          "intensity": "intensive"
-        },
         {
           "date": "20260925",
           "hit": false,
@@ -848,8 +867,8 @@
         },
         {
           "date": "20260926",
-          "hit": true,
-          "intensity": "intensive"
+          "hit": false,
+          "intensity": "none"
         },
         {
           "date": "20260927",
@@ -873,473 +892,13 @@
         },
         {
           "date": "20261001",
-          "hit": false,
-          "intensity": "none"
+          "hit": true,
+          "intensity": "intensive"
         },
         {
           "date": "20261002",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261003",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261004",
           "hit": false,
           "intensity": "none"
-        },
-        {
-          "date": "20261005",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
-          "date": "20261006",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261007",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261008",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261009",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261010",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261011",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261012",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261013",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261014",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261015",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261016",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261017",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
-          "date": "20261018",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261019",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261020",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
-          "date": "20261021",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261022",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261023",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
-          "date": "20261024",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261025",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261026",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261027",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261028",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261029",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261030",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
-          "date": "20261031",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261101",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
-          "date": "20261102",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261103",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261104",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261105",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261106",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261107",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261108",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261109",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261110",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261111",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261112",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
-          "date": "20261113",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261114",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261115",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261116",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
-          "date": "20261117",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261118",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261119",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261120",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261121",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261122",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261123",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261124",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261125",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261126",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261127",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261128",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261129",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261130",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261201",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
-          "date": "20261202",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261203",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261204",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261205",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261206",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261207",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261208",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
-          "date": "20261209",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261210",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261211",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261212",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261213",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261214",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
-          "date": "20261215",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261216",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261217",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261218",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261219",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261220",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261221",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20261222",
-          "hit": true,
-          "intensity": "intensive"
-        }
-      ],
-      "first_seen": "20260924",
-      "hit_count": 74,
-      "recent_hit_count": 7
-    },
-    "半导体": {
-      "keyword": "半导体",
-      "stage": "密集政策期",
-      "stage_code": 3,
-      "timeline": [
-        {
-          "date": "20260924",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
-          "date": "20260925",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
-          "date": "20260926",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
-          "date": "20260927",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
-          "date": "20260928",
-          "hit": true,
-          "intensity": "intensive"
-        },
-        {
-          "date": "20260929",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
-          "date": "20260930",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
-          "date": "20261001",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
-          "date": "20261002",
-          "hit": true,
-          "intensity": "intensive"
         },
         {
           "date": "20261003",
@@ -1348,23 +907,23 @@
         },
         {
           "date": "20261004",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
-          "date": "20261005",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
-          "date": "20261006",
           "hit": true,
           "intensity": "intensive"
         },
         {
-          "date": "20261007",
+          "date": "20261005",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261006",
           "hit": false,
           "intensity": "none"
+        },
+        {
+          "date": "20261007",
+          "hit": true,
+          "intensity": "intensive"
         },
         {
           "date": "20261008",
@@ -1378,18 +937,18 @@
         },
         {
           "date": "20261010",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20261011",
           "hit": true,
           "intensity": "intensive"
         },
         {
-          "date": "20261011",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
           "date": "20261012",
-          "hit": false,
-          "intensity": "none"
+          "hit": true,
+          "intensity": "intensive"
         },
         {
           "date": "20261013",
@@ -1403,8 +962,8 @@
         },
         {
           "date": "20261015",
-          "hit": false,
-          "intensity": "none"
+          "hit": true,
+          "intensity": "intensive"
         },
         {
           "date": "20261016",
@@ -1413,8 +972,8 @@
         },
         {
           "date": "20261017",
-          "hit": false,
-          "intensity": "none"
+          "hit": true,
+          "intensity": "intensive"
         },
         {
           "date": "20261018",
@@ -1428,8 +987,8 @@
         },
         {
           "date": "20261020",
-          "hit": false,
-          "intensity": "none"
+          "hit": true,
+          "intensity": "intensive"
         },
         {
           "date": "20261021",
@@ -1443,8 +1002,8 @@
         },
         {
           "date": "20261023",
-          "hit": false,
-          "intensity": "none"
+          "hit": true,
+          "intensity": "intensive"
         },
         {
           "date": "20261024",
@@ -1453,8 +1012,8 @@
         },
         {
           "date": "20261025",
-          "hit": false,
-          "intensity": "none"
+          "hit": true,
+          "intensity": "intensive"
         },
         {
           "date": "20261026",
@@ -1473,8 +1032,8 @@
         },
         {
           "date": "20261029",
-          "hit": true,
-          "intensity": "intensive"
+          "hit": false,
+          "intensity": "none"
         },
         {
           "date": "20261030",
@@ -1488,8 +1047,8 @@
         },
         {
           "date": "20261101",
-          "hit": false,
-          "intensity": "none"
+          "hit": true,
+          "intensity": "intensive"
         },
         {
           "date": "20261102",
@@ -1503,8 +1062,8 @@
         },
         {
           "date": "20261104",
-          "hit": true,
-          "intensity": "intensive"
+          "hit": false,
+          "intensity": "none"
         },
         {
           "date": "20261105",
@@ -1528,8 +1087,8 @@
         },
         {
           "date": "20261109",
-          "hit": true,
-          "intensity": "intensive"
+          "hit": false,
+          "intensity": "none"
         },
         {
           "date": "20261110",
@@ -1548,13 +1107,13 @@
         },
         {
           "date": "20261113",
-          "hit": false,
-          "intensity": "none"
+          "hit": true,
+          "intensity": "intensive"
         },
         {
           "date": "20261114",
-          "hit": true,
-          "intensity": "intensive"
+          "hit": false,
+          "intensity": "none"
         },
         {
           "date": "20261115",
@@ -1563,8 +1122,8 @@
         },
         {
           "date": "20261116",
-          "hit": true,
-          "intensity": "intensive"
+          "hit": false,
+          "intensity": "none"
         },
         {
           "date": "20261117",
@@ -1588,8 +1147,8 @@
         },
         {
           "date": "20261121",
-          "hit": true,
-          "intensity": "intensive"
+          "hit": false,
+          "intensity": "none"
         },
         {
           "date": "20261122",
@@ -1598,8 +1157,8 @@
         },
         {
           "date": "20261123",
-          "hit": false,
-          "intensity": "none"
+          "hit": true,
+          "intensity": "intensive"
         },
         {
           "date": "20261124",
@@ -1618,8 +1177,8 @@
         },
         {
           "date": "20261127",
-          "hit": true,
-          "intensity": "intensive"
+          "hit": false,
+          "intensity": "none"
         },
         {
           "date": "20261128",
@@ -1628,8 +1187,8 @@
         },
         {
           "date": "20261129",
-          "hit": false,
-          "intensity": "none"
+          "hit": true,
+          "intensity": "intensive"
         },
         {
           "date": "20261130",
@@ -1648,18 +1207,18 @@
         },
         {
           "date": "20261203",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20261204",
           "hit": true,
           "intensity": "intensive"
         },
         {
-          "date": "20261204",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
           "date": "20261205",
-          "hit": false,
-          "intensity": "none"
+          "hit": true,
+          "intensity": "intensive"
         },
         {
           "date": "20261206",
@@ -1673,8 +1232,8 @@
         },
         {
           "date": "20261208",
-          "hit": true,
-          "intensity": "intensive"
+          "hit": false,
+          "intensity": "none"
         },
         {
           "date": "20261209",
@@ -1683,8 +1242,8 @@
         },
         {
           "date": "20261210",
-          "hit": false,
-          "intensity": "none"
+          "hit": true,
+          "intensity": "intensive"
         },
         {
           "date": "20261211",
@@ -1693,8 +1252,8 @@
         },
         {
           "date": "20261212",
-          "hit": true,
-          "intensity": "intensive"
+          "hit": false,
+          "intensity": "none"
         },
         {
           "date": "20261213",
@@ -1713,8 +1272,8 @@
         },
         {
           "date": "20261216",
-          "hit": true,
-          "intensity": "intensive"
+          "hit": false,
+          "intensity": "none"
         },
         {
           "date": "20261217",
@@ -1728,27 +1287,32 @@
         },
         {
           "date": "20261219",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
-          "date": "20261220",
           "hit": true,
           "intensity": "intensive"
         },
         {
-          "date": "20261221",
+          "date": "20261220",
           "hit": false,
           "intensity": "none"
         },
         {
+          "date": "20261221",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
           "date": "20261222",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20261223",
           "hit": true,
           "intensity": "intensive"
         }
       ],
       "first_seen": "20260928",
-      "hit_count": 24,
+      "hit_count": 30,
       "recent_hit_count": 7
     },
     "机器人": {
@@ -1757,11 +1321,6 @@
       "stage_code": 3,
       "timeline": [
         {
-          "date": "20260924",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
           "date": "20260925",
           "hit": false,
           "intensity": "none"
@@ -2203,24 +1762,24 @@
         },
         {
           "date": "20261222",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261223",
           "hit": true,
           "intensity": "intensive"
         }
       ],
       "first_seen": "20260929",
-      "hit_count": 33,
+      "hit_count": 34,
       "recent_hit_count": 7
     },
-    "军工": {
-      "keyword": "军工",
+    "石油能源": {
+      "keyword": "石油能源",
       "stage": "密集政策期",
       "stage_code": 3,
       "timeline": [
-        {
-          "date": "20260924",
-          "hit": false,
-          "intensity": "none"
-        },
         {
           "date": "20260925",
           "hit": false,
@@ -2228,8 +1787,8 @@
         },
         {
           "date": "20260926",
-          "hit": false,
-          "intensity": "none"
+          "hit": true,
+          "intensity": "intensive"
         },
         {
           "date": "20260927",
@@ -2238,8 +1797,8 @@
         },
         {
           "date": "20260928",
-          "hit": true,
-          "intensity": "intensive"
+          "hit": false,
+          "intensity": "none"
         },
         {
           "date": "20260929",
@@ -2258,8 +1817,8 @@
         },
         {
           "date": "20261002",
-          "hit": true,
-          "intensity": "intensive"
+          "hit": false,
+          "intensity": "none"
         },
         {
           "date": "20261003",
@@ -2273,8 +1832,8 @@
         },
         {
           "date": "20261005",
-          "hit": true,
-          "intensity": "intensive"
+          "hit": false,
+          "intensity": "none"
         },
         {
           "date": "20261006",
@@ -2283,8 +1842,8 @@
         },
         {
           "date": "20261007",
-          "hit": true,
-          "intensity": "intensive"
+          "hit": false,
+          "intensity": "none"
         },
         {
           "date": "20261008",
@@ -2338,8 +1897,8 @@
         },
         {
           "date": "20261018",
-          "hit": true,
-          "intensity": "intensive"
+          "hit": false,
+          "intensity": "none"
         },
         {
           "date": "20261019",
@@ -2358,8 +1917,8 @@
         },
         {
           "date": "20261022",
-          "hit": true,
-          "intensity": "intensive"
+          "hit": false,
+          "intensity": "none"
         },
         {
           "date": "20261023",
@@ -2368,8 +1927,8 @@
         },
         {
           "date": "20261024",
-          "hit": true,
-          "intensity": "intensive"
+          "hit": false,
+          "intensity": "none"
         },
         {
           "date": "20261025",
@@ -2378,8 +1937,8 @@
         },
         {
           "date": "20261026",
-          "hit": false,
-          "intensity": "none"
+          "hit": true,
+          "intensity": "intensive"
         },
         {
           "date": "20261027",
@@ -2388,8 +1947,8 @@
         },
         {
           "date": "20261028",
-          "hit": false,
-          "intensity": "none"
+          "hit": true,
+          "intensity": "intensive"
         },
         {
           "date": "20261029",
@@ -2398,8 +1957,8 @@
         },
         {
           "date": "20261030",
-          "hit": false,
-          "intensity": "none"
+          "hit": true,
+          "intensity": "intensive"
         },
         {
           "date": "20261031",
@@ -2408,8 +1967,8 @@
         },
         {
           "date": "20261101",
-          "hit": true,
-          "intensity": "intensive"
+          "hit": false,
+          "intensity": "none"
         },
         {
           "date": "20261102",
@@ -2418,8 +1977,8 @@
         },
         {
           "date": "20261103",
-          "hit": false,
-          "intensity": "none"
+          "hit": true,
+          "intensity": "intensive"
         },
         {
           "date": "20261104",
@@ -2453,23 +2012,23 @@
         },
         {
           "date": "20261110",
-          "hit": true,
-          "intensity": "intensive"
+          "hit": false,
+          "intensity": "none"
         },
         {
           "date": "20261111",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
-          "date": "20261112",
           "hit": true,
           "intensity": "intensive"
         },
         {
-          "date": "20261113",
+          "date": "20261112",
           "hit": false,
           "intensity": "none"
+        },
+        {
+          "date": "20261113",
+          "hit": true,
+          "intensity": "intensive"
         },
         {
           "date": "20261114",
@@ -2548,18 +2107,478 @@
         },
         {
           "date": "20261129",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20261130",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261201",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20261202",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20261203",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20261204",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261205",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261206",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261207",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261208",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20261209",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261210",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261211",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20261212",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20261213",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20261214",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261215",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20261216",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20261217",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261218",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261219",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261220",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261221",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261222",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261223",
+          "hit": false,
+          "intensity": "none"
+        }
+      ],
+      "first_seen": "20260926",
+      "hit_count": 59,
+      "recent_hit_count": 7
+    },
+    "农业": {
+      "keyword": "农业",
+      "stage": "密集政策期",
+      "stage_code": 3,
+      "timeline": [
+        {
+          "date": "20260925",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20260926",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20260927",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20260928",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20260929",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20260930",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20261001",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20261002",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261003",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261004",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20261005",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20261006",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261007",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261008",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261009",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261010",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261011",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261012",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261013",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261014",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261015",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261016",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261017",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20261018",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261019",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261020",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20261021",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261022",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261023",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20261024",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261025",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261026",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261027",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261028",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261029",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261030",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20261031",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261101",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20261102",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261103",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261104",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261105",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261106",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261107",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261108",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261109",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261110",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261111",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261112",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20261113",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261114",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261115",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261116",
+          "hit": false,
+          "intensity": "none"
+        },
+        {
+          "date": "20261117",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261118",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261119",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261120",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261121",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261122",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261123",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261124",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261125",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261126",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261127",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261128",
+          "hit": true,
+          "intensity": "intensive"
+        },
+        {
+          "date": "20261129",
           "hit": true,
           "intensity": "intensive"
         },
         {
           "date": "20261130",
-          "hit": false,
-          "intensity": "none"
+          "hit": true,
+          "intensity": "intensive"
         },
         {
           "date": "20261201",
-          "hit": true,
-          "intensity": "intensive"
+          "hit": false,
+          "intensity": "none"
         },
         {
           "date": "20261202",
@@ -2608,8 +2627,8 @@
         },
         {
           "date": "20261211",
-          "hit": false,
-          "intensity": "none"
+          "hit": true,
+          "intensity": "intensive"
         },
         {
           "date": "20261212",
@@ -2665,10 +2684,15 @@
           "date": "20261222",
           "hit": true,
           "intensity": "intensive"
+        },
+        {
+          "date": "20261223",
+          "hit": false,
+          "intensity": "none"
         }
       ],
-      "first_seen": "20260927",
-      "hit_count": 68,
+      "first_seen": "20260926",
+      "hit_count": 73,
       "recent_hit_count": 7
     },
     "医药": {
@@ -2677,11 +2701,6 @@
       "stage_code": 3,
       "timeline": [
         {
-          "date": "20260924",
-          "hit": false,
-          "intensity": "none"
-        },
-        {
           "date": "20260925",
           "hit": false,
           "intensity": "none"
@@ -3125,6 +3144,11 @@
           "date": "20261222",
           "hit": true,
           "intensity": "intensive"
+        },
+        {
+          "date": "20261223",
+          "hit": false,
+          "intensity": "none"
         }
       ],
       "first_seen": "20260928",
