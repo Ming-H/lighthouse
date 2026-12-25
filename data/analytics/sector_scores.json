@@ -1,5 +1,5 @@
 {
-  "date": "20261224",
+  "date": "20261225",
   "scores": [
     {
       "sector": "房地产",
@@ -39,42 +39,6 @@
         {
           "date": "20261219",
           "title": "[视频]住房消费政策“组合拳”持续发力"
-        }
-      ]
-    },
-    {
-      "sector": "煤炭",
-      "score": 93,
-      "week_count": 4,
-      "prev_count": 0,
-      "trend": "NEW",
-      "policy_level": "国务院",
-      "intensity_level": "intensive",
-      "is_first": true,
-      "stocks": [
-        {
-          "code": "601088",
-          "name": "中国神华",
-          "market": "SH"
-        },
-        {
-          "code": "601898",
-          "name": "中煤能源",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261224",
-          "title": "[视频]中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》"
-        },
-        {
-          "date": "20261224",
-          "title": "[视频]国内联播快讯"
-        },
-        {
-          "date": "20261218",
-          "title": "[视频]今年我国能源生产总量达52亿吨标准煤"
         }
       ]
     },
@@ -158,60 +122,65 @@
       ]
     },
     {
-      "sector": "银行金融",
-      "score": 75,
-      "week_count": 10,
-      "prev_count": 5,
-      "trend": "+100%",
-      "policy_level": "央行",
+      "sector": "基建投资",
+      "score": 68,
+      "week_count": 24,
+      "prev_count": 23,
+      "trend": "+4%",
+      "policy_level": "国务院",
       "intensity_level": "intensive",
       "is_first": false,
       "stocks": [
         {
-          "code": "601398",
-          "name": "工商银行",
+          "code": "601186",
+          "name": "中国铁建",
           "market": "SH"
         },
         {
-          "code": "600036",
-          "name": "招商银行",
+          "code": "601800",
+          "name": "中国交建",
           "market": "SH"
         },
         {
-          "code": "601166",
-          "name": "兴业银行",
+          "code": "601669",
+          "name": "中国电建",
+          "market": "SH"
+        },
+        {
+          "code": "601390",
+          "name": "中国中铁",
           "market": "SH"
         }
       ],
       "trigger_articles": [
         {
-          "date": "20261221",
-          "title": "[视频]赵乐际主持召开十四届全国人大常委会第七十七次委员长会议 决定十四届全国人大常委会第二十六次会议12月28日至31日在京举行"
+          "date": "20261225",
+          "title": "[视频]今年我国粮食收购达4亿吨 市场运行平稳"
         },
         {
-          "date": "20261221",
-          "title": "[视频]【学习贯彻党的二十届五中全会精神】面向基层宣讲 推动全会精神见行见效"
+          "date": "20261225",
+          "title": "[视频]国际联播快讯"
         },
         {
-          "date": "20261219",
-          "title": "[视频]住房消费政策“组合拳”持续发力"
+          "date": "20261224",
+          "title": "[视频]各地多举措应对寒潮天气"
         },
         {
-          "date": "20261218",
+          "date": "20261224",
           "title": "[视频]国内联播快讯"
         },
         {
-          "date": "20261218",
-          "title": "[视频]国际联播快讯"
+          "date": "20261223",
+          "title": "[视频]王沪宁对柬埔寨进行正式友好访问"
         }
       ]
     },
     {
       "sector": "石油能源",
-      "score": 71,
-      "week_count": 11,
-      "prev_count": 3,
-      "trend": "+267%",
+      "score": 66,
+      "week_count": 10,
+      "prev_count": 4,
+      "trend": "+150%",
       "policy_level": "财政部",
       "intensity_level": "results",
       "is_first": false,
@@ -257,10 +226,10 @@
     },
     {
       "sector": "医药",
-      "score": 70,
-      "week_count": 15,
-      "prev_count": 14,
-      "trend": "+7%",
+      "score": 65,
+      "week_count": 13,
+      "prev_count": 16,
+      "trend": "+-19%",
       "policy_level": "国常会",
       "intensity_level": "intensive",
       "is_first": false,
@@ -283,6 +252,10 @@
       ],
       "trigger_articles": [
         {
+          "date": "20261225",
+          "title": "[视频]神舟二十四号载人飞行任务满一个月 多项科学实验高效推进"
+        },
+        {
           "date": "20261224",
           "title": "[视频]医保目录谈判药报销超13.5亿人次 为群众减负1.4万亿元"
         },
@@ -297,118 +270,47 @@
         {
           "date": "20261220",
           "title": "[视频]【新思想引领新征程】高标准建设海南自由贸易港 加快推进高水平开放"
-        },
-        {
-          "date": "20261220",
-          "title": "[视频]让人民群众切实感受到公平正义就在身边"
         }
       ]
     },
     {
-      "sector": "军工",
-      "score": 66,
-      "week_count": 19,
-      "prev_count": 9,
-      "trend": "+111%",
-      "policy_level": "央行",
-      "intensity_level": "results",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "600893",
-          "name": "航发动力",
-          "market": "SH"
-        },
-        {
-          "code": "600760",
-          "name": "中航沈飞",
-          "market": "SH"
-        },
-        {
-          "code": "002179",
-          "name": "中航光电",
-          "market": "SZ"
-        },
-        {
-          "code": "600862",
-          "name": "中航高科",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261224",
-          "title": "[视频]韩正会见沙特国王特使、国防大臣哈立德"
-        },
-        {
-          "date": "20261224",
-          "title": "[视频]俄罗斯和乌克兰临时停火开始生效"
-        },
-        {
-          "date": "20261223",
-          "title": "[视频]国际联播快讯"
-        },
-        {
-          "date": "20261222",
-          "title": "[视频]退役军人事务部 中央军委政治工作部 全国双拥办联合下发通知要求做好新年春节期间拥军优属 拥政爱民工作"
-        },
-        {
-          "date": "20261222",
-          "title": "[视频]伊朗称对科威特境内美军基地发动导弹打击"
-        }
-      ]
-    },
-    {
-      "sector": "基建投资",
-      "score": 65,
-      "week_count": 23,
-      "prev_count": 23,
-      "trend": "+0%",
-      "policy_level": "央行",
+      "sector": "银行金融",
+      "score": 63,
+      "week_count": 5,
+      "prev_count": 8,
+      "trend": "+-38%",
+      "policy_level": "国务院",
       "intensity_level": "intensive",
       "is_first": false,
       "stocks": [
         {
-          "code": "601186",
-          "name": "中国铁建",
+          "code": "601398",
+          "name": "工商银行",
           "market": "SH"
         },
         {
-          "code": "601800",
-          "name": "中国交建",
+          "code": "600036",
+          "name": "招商银行",
           "market": "SH"
         },
         {
-          "code": "601669",
-          "name": "中国电建",
-          "market": "SH"
-        },
-        {
-          "code": "601390",
-          "name": "中国中铁",
+          "code": "601166",
+          "name": "兴业银行",
           "market": "SH"
         }
       ],
       "trigger_articles": [
         {
-          "date": "20261224",
-          "title": "[视频]各地多举措应对寒潮天气"
+          "date": "20261221",
+          "title": "[视频]赵乐际主持召开十四届全国人大常委会第七十七次委员长会议 决定十四届全国人大常委会第二十六次会议12月28日至31日在京举行"
         },
         {
-          "date": "20261224",
-          "title": "[视频]国内联播快讯"
+          "date": "20261221",
+          "title": "[视频]【学习贯彻党的二十届五中全会精神】面向基层宣讲 推动全会精神见行见效"
         },
         {
-          "date": "20261223",
-          "title": "[视频]王沪宁对柬埔寨进行正式友好访问"
-        },
-        {
-          "date": "20261223",
-          "title": "[视频]国内联播快讯"
-        },
-        {
-          "date": "20261223",
-          "title": "[视频]国际联播快讯"
+          "date": "20261219",
+          "title": "[视频]住房消费政策“组合拳”持续发力"
         }
       ]
     },
@@ -416,8 +318,8 @@
       "sector": "AI人工智能",
       "score": 63,
       "week_count": 8,
-      "prev_count": 18,
-      "trend": "+-56%",
+      "prev_count": 19,
+      "trend": "+-58%",
       "policy_level": "国务院",
       "intensity_level": "intensive",
       "is_first": false,
@@ -445,6 +347,10 @@
       ],
       "trigger_articles": [
         {
+          "date": "20261225",
+          "title": "[视频]国家推出30项举措促进民营经济高质量发展"
+        },
+        {
           "date": "20261224",
           "title": "[视频]【新思想引领新征程】富民产业托起乡村幸福生活"
         },
@@ -459,10 +365,6 @@
         {
           "date": "20261221",
           "title": "[视频]赵乐际主持召开十四届全国人大常委会第七十七次委员长会议 决定十四届全国人大常委会第二十六次会议12月28日至31日在京举行"
-        },
-        {
-          "date": "20261220",
-          "title": "[视频]【一线调研】26把锁的“破”与“立”"
         }
       ]
     },
@@ -513,104 +415,126 @@
       ]
     },
     {
-      "sector": "新能源",
-      "score": 61,
-      "week_count": 7,
-      "prev_count": 10,
-      "trend": "+-30%",
-      "policy_level": "国家发改委",
-      "intensity_level": "intensive",
+      "sector": "消费",
+      "score": 56,
+      "week_count": 12,
+      "prev_count": 12,
+      "trend": "+0%",
+      "policy_level": "财政部",
+      "intensity_level": "results",
       "is_first": false,
       "stocks": [
         {
-          "code": "601012",
-          "name": "隆基绿能",
+          "code": "600519",
+          "name": "贵州茅台",
           "market": "SH"
         },
         {
-          "code": "300274",
-          "name": "阳光电源",
+          "code": "000858",
+          "name": "五粮液",
           "market": "SZ"
         },
         {
-          "code": "600905",
-          "name": "三峡能源",
+          "code": "601888",
+          "name": "中国中免",
           "market": "SH"
-        },
-        {
-          "code": "002459",
-          "name": "晶澳科技",
-          "market": "SZ"
         }
       ],
       "trigger_articles": [
+        {
+          "date": "20261225",
+          "title": "[视频]2027年更加积极有效的财政政策将着力惠民生增后劲"
+        },
+        {
+          "date": "20261224",
+          "title": "[视频]中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》"
+        },
         {
           "date": "20261223",
           "title": "[视频]今年以来消费品以旧换新政策惠及超3亿人次"
         },
         {
+          "date": "20261223",
+          "title": "[视频]国际联播快讯"
+        },
+        {
           "date": "20261222",
-          "title": "[视频]多项政策举措鼓励民营企业参与国家重大项目建设"
+          "title": "[视频]国内联播快讯"
+        }
+      ]
+    },
+    {
+      "sector": "外贸",
+      "score": 55,
+      "week_count": 8,
+      "prev_count": 22,
+      "trend": "+-64%",
+      "policy_level": "中央政治局",
+      "intensity_level": "results",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "601872",
+          "name": "招商港口",
+          "market": "SH"
+        },
+        {
+          "code": "600018",
+          "name": "上港集团",
+          "market": "SH"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261224",
+          "title": "[视频]国内联播快讯"
+        },
+        {
+          "date": "20261223",
+          "title": "[视频]王沪宁对柬埔寨进行正式友好访问"
+        },
+        {
+          "date": "20261222",
+          "title": "[视频]王沪宁对越南进行正式友好访问"
         },
         {
           "date": "20261222",
           "title": "[视频]国内联播快讯"
         },
         {
-          "date": "20261218",
-          "title": "[视频]今年我国能源生产总量达52亿吨标准煤"
-        },
-        {
-          "date": "20261218",
-          "title": "[视频]工业经济平稳增长 高端制造支撑明显"
+          "date": "20261220",
+          "title": "[视频]【新思想引领新征程】高标准建设海南自由贸易港 加快推进高水平开放"
         }
       ]
     },
     {
-      "sector": "农业",
-      "score": 60,
-      "week_count": 21,
-      "prev_count": 18,
-      "trend": "+17%",
-      "policy_level": "中央政治局",
-      "intensity_level": "results",
+      "sector": "煤炭",
+      "score": 53,
+      "week_count": 2,
+      "prev_count": 2,
+      "trend": "+0%",
+      "policy_level": "国务院",
+      "intensity_level": "intensive",
       "is_first": false,
       "stocks": [
         {
-          "code": "600598",
-          "name": "北大荒",
+          "code": "601088",
+          "name": "中国神华",
           "market": "SH"
         },
         {
-          "code": "000998",
-          "name": "隆平高科",
-          "market": "SZ"
-        },
-        {
-          "code": "300498",
-          "name": "温氏股份",
-          "market": "SZ"
+          "code": "601898",
+          "name": "中煤能源",
+          "market": "SH"
         }
       ],
       "trigger_articles": [
         {
           "date": "20261224",
-          "title": "[视频]【新思想引领新征程】富民产业托起乡村幸福生活"
+          "title": "[视频]中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》"
         },
         {
-          "date": "20261222",
-          "title": "[视频]各地冬季农业生产有序推进"
-        },
-        {
-          "date": "20261221",
-          "title": "[视频]我国加快推进灌区现代化建设与改造"
-        },
-        {
-          "date": "20261221",
-          "title": "[视频]应对雨雪冰冻天气 各地多举措保“菜篮子”供给"
-        },
-        {
-          "date": "20261221",
+          "date": "20261224",
           "title": "[视频]国内联播快讯"
         }
       ]
@@ -662,120 +586,139 @@
       ]
     },
     {
-      "sector": "外贸",
+      "sector": "农业",
       "score": 51,
-      "week_count": 10,
-      "prev_count": 22,
-      "trend": "+-55%",
-      "policy_level": "央行",
-      "intensity_level": "results",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "601872",
-          "name": "招商港口",
-          "market": "SH"
-        },
-        {
-          "code": "600018",
-          "name": "上港集团",
-          "market": "SH"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261224",
-          "title": "[视频]国内联播快讯"
-        },
-        {
-          "date": "20261223",
-          "title": "[视频]王沪宁对柬埔寨进行正式友好访问"
-        },
-        {
-          "date": "20261222",
-          "title": "[视频]王沪宁对越南进行正式友好访问"
-        },
-        {
-          "date": "20261222",
-          "title": "[视频]国内联播快讯"
-        },
-        {
-          "date": "20261220",
-          "title": "[视频]【新思想引领新征程】高标准建设海南自由贸易港 加快推进高水平开放"
-        }
-      ]
-    },
-    {
-      "sector": "黄金",
-      "score": 51,
-      "week_count": 2,
-      "prev_count": 1,
-      "trend": "+100%",
-      "policy_level": "",
-      "intensity_level": "intensive",
-      "is_first": false,
-      "stocks": [
-        {
-          "code": "600547",
-          "name": "山东黄金",
-          "market": "SH"
-        },
-        {
-          "code": "600489",
-          "name": "中金黄金",
-          "market": "SH"
-        },
-        {
-          "code": "002155",
-          "name": "湖南黄金",
-          "market": "SZ"
-        }
-      ],
-      "trigger_articles": [
-        {
-          "date": "20261224",
-          "title": "[视频]国内联播快讯"
-        },
-        {
-          "date": "20261218",
-          "title": "[视频]电视专题片《运筹帷幄谋大势 自信从容显担当——习近平主席赴美国出席二十国集团领导人第二十一次峰会纪实》今晚播出"
-        }
-      ]
-    },
-    {
-      "sector": "消费",
-      "score": 51,
-      "week_count": 10,
-      "prev_count": 15,
-      "trend": "+-33%",
+      "week_count": 14,
+      "prev_count": 23,
+      "trend": "+-39%",
       "policy_level": "财政部",
       "intensity_level": "results",
       "is_first": false,
       "stocks": [
         {
-          "code": "600519",
-          "name": "贵州茅台",
+          "code": "600598",
+          "name": "北大荒",
           "market": "SH"
         },
         {
-          "code": "000858",
-          "name": "五粮液",
+          "code": "000998",
+          "name": "隆平高科",
           "market": "SZ"
         },
         {
-          "code": "601888",
-          "name": "中国中免",
+          "code": "300498",
+          "name": "温氏股份",
+          "market": "SZ"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261225",
+          "title": "[视频]今年我国粮食收购达4亿吨 市场运行平稳"
+        },
+        {
+          "date": "20261224",
+          "title": "[视频]【新思想引领新征程】富民产业托起乡村幸福生活"
+        },
+        {
+          "date": "20261222",
+          "title": "[视频]各地冬季农业生产有序推进"
+        },
+        {
+          "date": "20261221",
+          "title": "[视频]我国加快推进灌区现代化建设与改造"
+        },
+        {
+          "date": "20261221",
+          "title": "[视频]应对雨雪冰冻天气 各地多举措保“菜篮子”供给"
+        }
+      ]
+    },
+    {
+      "sector": "新能源",
+      "score": 51,
+      "week_count": 3,
+      "prev_count": 11,
+      "trend": "+-73%",
+      "policy_level": "国家发改委",
+      "intensity_level": "intensive",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "601012",
+          "name": "隆基绿能",
+          "market": "SH"
+        },
+        {
+          "code": "300274",
+          "name": "阳光电源",
+          "market": "SZ"
+        },
+        {
+          "code": "600905",
+          "name": "三峡能源",
+          "market": "SH"
+        },
+        {
+          "code": "002459",
+          "name": "晶澳科技",
+          "market": "SZ"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261223",
+          "title": "[视频]今年以来消费品以旧换新政策惠及超3亿人次"
+        },
+        {
+          "date": "20261222",
+          "title": "[视频]多项政策举措鼓励民营企业参与国家重大项目建设"
+        },
+        {
+          "date": "20261222",
+          "title": "[视频]国内联播快讯"
+        }
+      ]
+    },
+    {
+      "sector": "军工",
+      "score": 47,
+      "week_count": 16,
+      "prev_count": 12,
+      "trend": "+33%",
+      "policy_level": "",
+      "intensity_level": "results",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "600893",
+          "name": "航发动力",
+          "market": "SH"
+        },
+        {
+          "code": "600760",
+          "name": "中航沈飞",
+          "market": "SH"
+        },
+        {
+          "code": "002179",
+          "name": "中航光电",
+          "market": "SZ"
+        },
+        {
+          "code": "600862",
+          "name": "中航高科",
           "market": "SH"
         }
       ],
       "trigger_articles": [
         {
           "date": "20261224",
-          "title": "[视频]中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》"
+          "title": "[视频]韩正会见沙特国王特使、国防大臣哈立德"
         },
         {
-          "date": "20261223",
-          "title": "[视频]今年以来消费品以旧换新政策惠及超3亿人次"
+          "date": "20261224",
+          "title": "[视频]俄罗斯和乌克兰临时停火开始生效"
         },
         {
           "date": "20261223",
@@ -783,11 +726,11 @@
         },
         {
           "date": "20261222",
-          "title": "[视频]国内联播快讯"
+          "title": "[视频]退役军人事务部 中央军委政治工作部 全国双拥办联合下发通知要求做好新年春节期间拥军优属 拥政爱民工作"
         },
         {
-          "date": "20261221",
-          "title": "[视频]国内联播快讯"
+          "date": "20261222",
+          "title": "[视频]伊朗称对科威特境内美军基地发动导弹打击"
         }
       ]
     },
@@ -826,6 +769,39 @@
         {
           "date": "20261223",
           "title": "[视频]【新思想引领新征程】城市更新 让生活更美好"
+        }
+      ]
+    },
+    {
+      "sector": "黄金",
+      "score": 31,
+      "week_count": 1,
+      "prev_count": 2,
+      "trend": "+-50%",
+      "policy_level": "",
+      "intensity_level": "intensive",
+      "is_first": false,
+      "stocks": [
+        {
+          "code": "600547",
+          "name": "山东黄金",
+          "market": "SH"
+        },
+        {
+          "code": "600489",
+          "name": "中金黄金",
+          "market": "SH"
+        },
+        {
+          "code": "002155",
+          "name": "湖南黄金",
+          "market": "SZ"
+        }
+      ],
+      "trigger_articles": [
+        {
+          "date": "20261224",
+          "title": "[视频]国内联播快讯"
         }
       ]
     }
