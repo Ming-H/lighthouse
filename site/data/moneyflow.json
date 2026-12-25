@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-24",
-  "trade_date": "2026年12月24日",
+  "date": "2026-12-25",
+  "trade_date": "2026年12月25日",
   "inflow_top3": [
     {
-      "name": "机械设备",
-      "amount": 109.3
+      "name": "银行",
+      "amount": 27.6
     },
     {
-      "name": "计算机",
-      "amount": 46.6
+      "name": "非银金融",
+      "amount": 17.5
     },
     {
-      "name": "消费电子",
-      "amount": 34.4
+      "name": "半导体",
+      "amount": 6.9
     }
   ],
   "outflow_top3": [
     {
-      "name": "通信",
-      "amount": -22.0
+      "name": "消费电子",
+      "amount": -52.2
     },
     {
-      "name": "银行",
-      "amount": -16.4
+      "name": "机械设备",
+      "amount": -44.5
     },
     {
-      "name": "家用电器",
-      "amount": -8.9
+      "name": "传媒",
+      "amount": -21.9
     }
   ],
-  "industry_top1": "机械设备",
-  "concept_top1": "机器人概念"
+  "industry_top1": "银行",
+  "concept_top1": "高股息精选"
 }
